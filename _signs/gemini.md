@@ -5,15 +5,15 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2026-11-29
+date: 2026-11-30
 og_image: /assets/og-gemini.png
 ---
 
-- **Started as:** the worth was said and it held — the runner wanted the signal back.
-- **On the road:** Mercury, your ruler, works [19°11′ Scorpio](/signs/scorpio) in your 6th — the lens is sharp; the Moon has left Cancer and no longer trines him, so the finding has to stand on its own. [Uranus backs up](/notes/retrograde) in your 1st at 3°33′ Gemini R, still rewriting the self-portrait. The Moon at [7°37′ Leo](/signs/leo) in your 3rd trines [retrograde Saturn](/notes/retrograde) in your 11th at 0.44° — the tightest line on the board runs from your words to the group's promise, and the brake approves. Venus sextiles Jupiter at 0.23° from your 5th — the message lands softly and almost exactly. The signal is out; now it has backing.
-- **Turning into:** the runner sends it — the finding becomes a shared plan.
+- **Started as:** the plan went out — the runner heard the sharp reply.
+- **On the road:** Mercury, your ruler, works [20°36′ Scorpio](/signs/scorpio) in your 6th — the lens is sharp — and today the [Moon](/signs/leo) at 21°47′ Leo in your 3rd squares him at 1.19°: the message bounces back as a near-exact objection. That is not static; it is a signal with an edge. The Moon conjuncts Jupiter in your 3rd at 4.96° and sextiles [Venus](/signs/libra) at 5.66°, so the words carry weight and a little warmth. [Uranus backs up](/notes/retrograde) in your 1st at 3°31′ Gemini R, still rewriting the self-portrait. The Sun trines [Saturn R](/notes/retrograde) in your 11th at 0.26° — the tightest line in the sky backs the group's promise almost exactly — while he squares Mars at 6.22°. Send it again, cleaner. The reply is part of the signal.
+- **Turning into:** the runner keeps the signal — the reply becomes a sharper message.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Mercury 19°11′ Scorpio (6th, ruler) · Uranus 3°33′ Gemini [R](/notes/retrograde) (1st) · Moon 7°37′ Leo (3rd, 74.4%; trine Saturn 0.44°) · Venus 26°56′ Libra (5th, sextile Jupiter 0.23°).
+Mercury 20°36′ Scorpio (6th, ruler; square Moon 1.19°) · Moon 21°47′ Leo (3rd, 63.8%; square Mercury 1.19°, conjunction Jupiter 4.96°, sextile Venus 5.66°) · Uranus 3°31′ Gemini [R](/notes/retrograde) (1st) · Sun 7°47′ Sagittarius (7th, trine Saturn 0.26°).
 </details>
-<p class="story-state"><strong>Story state:</strong> `the worth is said, and it holds → the held worth gets a green light`.</p>
+<p class="story-state"><strong>Story state:</strong> `the held worth gets a green light → the reply becomes a sharper signal`.</p>
