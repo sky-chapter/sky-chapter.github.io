@@ -5,15 +5,15 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-11-30
+date: 2026-12-01
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** the road was booked — the traveler had to tell someone where.
-- **On the road:** The [Sun is in your sign](/signs/sagittarius) at 7°47′. He trines [retrograde Saturn](/notes/retrograde) in your 5th at 0.26° — from 1.3° yesterday to almost exact, appetite and brake in near-perfect step — while he squares Mars in your 6th at 6.22°, so the pace still has a fight in it. Jupiter, your ruler, holds your 9th at 26°45′ and is still [conjunct Mars](/signs/virgo) at 4.81°: the far horizon remains in the plan. The [Moon](/signs/leo) at 21°47′ Leo conjuncts Jupiter in your 9th at 4.96° and squares Mercury in your 8th at 1.19° — the big feeling about the road gets translated into a short, sharp answer about the cost. Venus sextiles Jupiter at 0.7° from your 11th: the co-signer is generous, nearly on cue. For the ELI5 background on your sign and its ruler, KraSer's [Sagittarius Explained: The Galactic Archer, Jupiter & The Babylonian Pabilsag](https://www.youtube.com/watch?v=_UavGeblQh0) is the companion watch. Name the road. Then pack for it.
-- **Turning into:** the traveler names the road — the departure becomes a plan someone can follow.
+- **Started as:** the traveler named the road — now the road had to be walked in workboots.
+- **On the road:** The [Sun is in your sign](/signs/sagittarius) at 8°47′. He trines [retrograde Saturn](/notes/retrograde) in your 5th at 0.77° — from 0.26° yesterday, still the tightest line in the sky, appetite and brake in near-perfect step — while he squares Mars in your 10th at 6.86°, so the pace still has a fight in it. Jupiter, your ruler, holds your 9th at 26°47′ and is still [conjunct Mars](/signs/virgo) at 5.15°: the far horizon remains in the plan, but [Mercury squares Jupiter](/notes/aspects) at 4.74° from your 12th — the itinerary argues with the detail. The [Moon](/signs/virgo) at 5°35′ Virgo conjuncts Mars in your 10th at 3.65°: the big feeling about the road is now in the public work. Venus sextiles Jupiter at 1.21° from your 11th: the co-signer is generous, close on cue. Name the road. Then put the miles in.
+- **Turning into:** the traveler walks the road — the plan becomes a distance covered.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Sun 7°47′ Sagittarius (1st, ruler; trine Saturn 0.26°, square Mars 6.22°) · Jupiter 26°45′ Leo (9th, ruler; [conjunction](/notes/aspects) Mars 4.81°, conjunction Moon 4.96°, sextile Venus 0.7°) · Moon 21°47′ Leo (9th, 63.8%; square Mercury 1.19°) · Mars 1°34′ Virgo (6th).
+Sun 8°47′ Sagittarius (1st, ruler; trine Saturn 0.77°, square Mars 6.86°) · Jupiter 26°47′ Leo (9th, ruler; [conjunction](/notes/aspects) Mars 5.15°, square Mercury 4.74°, sextile Venus 1.21°) · Moon 5°35′ Virgo (10th, 52.8%; conjunction Mars 3.65°) · Mars 1°56′ Virgo (10th, square Sun 6.86°).
 </details>
-<p class="story-state"><strong>Story state:</strong> `the cost is approved, the road opens → the traveler names the road`.</p>
+<p class="story-state"><strong>Story state:</strong> `the traveler names the road → the traveler walks the road`.</p>

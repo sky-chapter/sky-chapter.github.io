@@ -5,15 +5,15 @@ glyph: "♑"
 element: earth
 order: 10
 mask: "the builder"
-date: 2026-11-30
+date: 2026-12-01
 og_image: /assets/og-capricorn.png
 ---
 
-- **Started as:** the first course was laid — the builder had to report it.
-- **On the road:** Your ruler [Saturn is retrograde](/notes/retrograde) at 8°02′ Aries in your 4th. The Moon's old 0.44° trine is gone; today the Sun trines him at 0.26° from your 12th — the tightest line in the sky, the slow work backed almost exactly. The [Moon](/signs/leo) at 21°47′ Leo in your 8th conjuncts Jupiter at 4.96° and squares [Mercury](/notes/aspects) in your 7th at 1.19°: the shared resource is full, and the partner's question about it is blunt. Venus sextiles Jupiter in your 8th at 0.7° — a resource through another person, nearly exact — and [sextiles Mars](/notes/aspects) in your 5th at 4.11°. Mars at [1°34′ Virgo](/signs/virgo) keeps the long plan in your 9th. Build slow. Report the course you actually laid.
-- **Turning into:** the builder reports the course — the stone becomes a measured wall.
+- **Started as:** the builder reported the course — now another course had to be laid.
+- **On the road:** Your ruler [Saturn is retrograde](/notes/retrograde) at 8°01′ Aries in your 4th. The Sun trines him at 0.77° from your 12th — still the tightest line in the sky, the slow work backed almost exactly. The [Moon](/signs/virgo) at 5°35′ Virgo in your 9th conjuncts Mars at 3.65° and the [Moon–Mars pair](/signs/virgo) sits with Jupiter at 5.15° in your 8th: the long plan now has daily hands on it. [Venus sextiles Jupiter](/signs/libra) at 1.21° from your 10th — a resource through another person, one of the closest lines in the sky — and [sextiles Mars](/notes/aspects) at 3.94°. Mars at [1°56′ Virgo](/signs/virgo) keeps the far plan in your 9th. Build slow. Report the course you actually laid, not the one you promised.
+- **Turning into:** the builder lays the next course — the wall rises by measured increments.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Saturn 8°02′ Aries [R](/notes/retrograde) (4th, ruler; trine Sun 0.26°) · Moon 21°47′ Leo (8th, 63.8%; conjunction Jupiter 4.96°, square Mercury 1.19°) · Venus 27°27′ Libra (10th, sextile Jupiter 0.7°, sextile Mars 4.11°) · Mars 1°34′ Virgo (9th).
+Saturn 8°01′ Aries [R](/notes/retrograde) (4th, ruler; trine Sun 0.77°) · Moon 5°35′ Virgo (9th, 52.8%; [conjunction](/notes/aspects) Mars 3.65°) · Venus 28°00′ Libra (10th, sextile Jupiter 1.21°, sextile Mars 3.94°) · Jupiter 26°47′ Leo (8th, conjunction Mars 5.15°).
 </details>
-<p class="story-state"><strong>Story state:</strong> `the estimate is permitted → the builder reports the course`.</p>
+<p class="story-state"><strong>Story state:</strong> `the builder reports the course → the builder lays the next course`.</p>
