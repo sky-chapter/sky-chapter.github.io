@@ -5,16 +5,16 @@ glyph: "♈"
 element: fire
 order: 1
 mask: "the racer"
-date: 2026-12-07
+date: 2026-12-08
 og_image: /assets/og-aries.png
 ---
 
-- **Started as:** Guarding personal territory against unexpected operational glitches.
-- **On the road:** With Saturn and retrograde Neptune anchoring your 1st house, you feel the weight of structural self-examination. Yet, Mercury in your 9th house throws an inspired trine to Neptune (0.64°), lifting your gaze toward distant horizons. You are drafting long-term survival plans, even as sudden mental jolts try to knock you off balance. The Sun in your 9th house forms a steady trine to Saturn, giving your ambitions a durable, grounded architecture.
-- **Turning into:** A sudden pivot toward immediate physical maintenance as internal pressure builds.
+- **Started as:** Guarding personal territory → mapping out long-range survival strategies
+- **On the road:** With the new moon lighting up your 9th house alongside Mercury, your eye is fixed on distant goals, but your ruler Mars in your 6th house is slamming into a 0.11° square with that very moon. Daily operations are suddenly a minefield of conflicting priorities. You want to charge ahead toward big horizons, but a sudden snag in your day-to-day routine or physical health demands immediate, unglamorous fixing. Saturn and Neptune in your 1st house [conjunction](/notes/aspects) keep you tethered to a sobering sense of personal responsibility, ensuring you don't burn bridges you actually need to cross.
+- **Turning into:** A sudden shift from frantic daily firefighting to structured, long-term boundary setting.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Saturn (7°34′ Aries R) and Neptune (1°15′ Aries R) occupy your 1st house. Ruler Mars is in Virgo in the 6th. Mercury (9th house) trines Neptune (0.64°) and opposes Uranus (3rd house), while the Sun (9th house) trines Saturn.
+Sun, Moon, and Mercury gather in Sagittarius (9th house), while your ruler Mars sits in Virgo (6th house) forming a razor-sharp square to the Moon (0.11°). Saturn and Neptune sit tightly conjunct in your 1st house, anchoring your physical reality against abstract expansion.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Guarding personal territory → mapping out long-range survival strategies</p>
+<p class="story-state"><strong>Story state:</strong> Mapping out long-range survival strategies → restructuring daily friction into long-range endurance</p>

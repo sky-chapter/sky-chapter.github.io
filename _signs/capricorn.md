@@ -5,16 +5,16 @@ glyph: "♑"
 element: earth
 order: 10
 mask: "the builder"
-date: 2026-12-07
+date: 2026-12-08
 og_image: /assets/og-capricorn.png
 ---
 
-- **Started as:** Reinforcing structural integrity against creeping obsolescence.
-- **On the road:** Your ruler Saturn sits retrograde in your 4th house of foundations, forming a stabilizing trine to the Sagittarius Sun in your 12th house. You are quietly repairing the unseen basement of your life—shoring up boundaries, reviewing past operational errors, and quietly reinforcing what matters most. While others scramble through noisy disruptions, your steady retreat yields profound structural clarity.
-- **Turning into:** A return to active public engagement as private repairs take hold.
+- **Started as:** Fortifying invisible frameworks → repairing structural vulnerabilities before the seasonal shift
+- **On the road:** The new moon and Sagittarius stellium occupy your 12th house of behind-the-scenes processing, rest, and subconscious friction. With your ruler Saturn retrograde in your 4th house forming a steady trine to the Sun, your foundational strength is being quietly reinforced away from the public eye. You may feel a subtle undercurrent of urgency, but resisting the urge to over-control will serve you best. Use this quiet zone to mend structural weak spots in your private life before stepping back into the fray.
+- **Turning into:** A move from behind-the-scenes retreat to structured, visible rebuilding.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Ruler Saturn (7°34′ Aries R) transits the 4th house, trine the Sun (12th house, 6.94°). Neptune R also occupies the 4th house.
+Sagittarius stellium gathers in your 12th house. Ruler Saturn retrograde in Aries (4th house) forms a stabilizing trine to the Sagittarius Sun, anchoring your private foundations.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Reinforcing structural integrity → executing deep, quiet basement repairs</p>
+<p class="story-state"><strong>Story state:</strong> Repairing structural vulnerabilities before the seasonal shift → reinforcing private architecture for public durability</p>

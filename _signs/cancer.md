@@ -5,16 +5,16 @@ glyph: "♋"
 element: water
 order: 4
 mask: "the keeper of the hearth"
-date: 2026-12-07
+date: 2026-12-08
 og_image: /assets/og-cancer.png
 ---
 
-- **Started as:** Shielding vulnerabilities while acting as an intuitive local radar.
-- **On the road:** The waning crescent Moon anchors your 1st house in Scorpio, sharpening your emotional instincts to a razor point. However, the Moon's square to Jupiter in your 2nd house highlights a tension between emotional protection and material expansion—you want to hunker down, but resources require active management. Use your intuition to sense structural weaknesses before they compromise your safehouse.
-- **Turning into:** A necessary shift from defensive nesting to external resource gathering.
+- **Started as:** Shielding vulnerabilities → balancing internal nesting with external resource demands
+- **On the road:** The new moon rises in your 6th house of work, daily habits, and health, throwing an intense spotlight on your working environment. Because this moon squares Mars in your 3rd house with breathtaking exactness (0.11° orb), your daily communication and transit lanes are prone to sudden friction, sharp words, or rushed logistics. You may feel pulled between the sanctuary of your private life and the relentless demands of your to-do list. Lean into your inner resilience; these sudden jolts are clearing out stale operational habits.
+- **Turning into:** A shift from reactive scheduling to a calmer, more sustainable pacing.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Moon (21°58′ Scorpio) transits the 1st house, squaring Jupiter in the 2nd house (4.63°). Ruler Mars is in Virgo in the 3rd.
+The new moon in Sagittarius occupies your 6th house, forming a tight square to Mars in Virgo (3rd house). Mercury sits conjunct the moon, intensifying mental processing around daily tasks and health routines.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Shielding vulnerabilities → balancing internal nesting with external resource demands</p>
+<p class="story-state"><strong>Story state:</strong> Balancing internal nesting with external resource demands → weeding out chaotic operational habits</p>

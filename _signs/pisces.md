@@ -5,16 +5,16 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-07
+date: 2026-12-08
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Translating subtle intuitive pulses into tangible forms.
-- **On the road:** Your co-ruler Neptune sits retrograde in your 1st house, forming a gorgeous, exact trine with Mercury in your 10th house (0.64°). Your professional and public life receives a profound wash of intuitive clarity and imaginative problem-solving. While Uranus and Mars stir up sudden administrative friction, your ability to dream the blueprint makes you an indispensable guide through complex transitions.
-- **Turning into:** A pivot toward securing material support for your visionary projects.
+- **Started as:** Channeling abstract visions → anchoring mystical concepts in tangible frameworks
+- **On the road:** The new moon illuminates your 10th house of career, public standing, and long-term direction, prompting a major professional reset. Mercury and the Sun join this spotlight, but they form a harmonious trine to your ruler Neptune (retrograde in your 1st house). This softens the high-stress squares happening elsewhere in the sky, offering you a deep well of intuitive grace to navigate career shifts. While others panic over sudden changes, you can perceive the larger spiritual arc beneath the noise.
+- **Turning into:** A move from intuitive contemplation to grounded professional execution.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Co-ruler Neptune (1°15′ Aries R) transits the 1st house, sextile Uranus (3rd house, 1.59°) and trine Mercury (10th house, 0.64°). Ruler Jupiter is in the 6th house.
+Sagittarius stellium occupies your 10th house, trined tightly by Neptune retrograde in your 1st house (0.88° orb with Mercury), blending public ambition with deep intuitive awareness.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Translating intuitive pulses → channeling visionary clarity into professional strategy</p>
+<p class="story-state"><strong>Story state:</strong> Anchoring mystical concepts in tangible frameworks → steering professional reinvention through intuitive clarity</p>

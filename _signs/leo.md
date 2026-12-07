@@ -5,16 +5,16 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-07
+date: 2026-12-08
 og_image: /assets/og-leo.png
 ---
 
-- **Started as:** Directing the spotlight while reconciling public goals with base realities.
-- **On the road:** Your ruler, the Sun, shines brightly from Sagittarius in your 5th house of creative expression, forming a solid trine to Saturn. This gives your artistic or personal gambits a rare, enduring discipline. Yet, Jupiter in your 1st house squares the Scorpio Moon, reminding you that your grand vision must account for private emotional costs and fluctuating energy reserves. 
-- **Turning into:** A pragmatic pivot toward refining creative execution.
+- **Started as:** Directing the spotlight → anchoring creative vision in disciplined execution
+- **On the road:** The new moon lands in your 5th house of authentic self-expression, romance, and creative risk, firing up your desire to make a bold statement. Yet, with Jupiter residing in your 1st house and receiving mild tension from the Sagittarius stellium, you might be tempted to overextend your promises. Venus in Scorpio in your 4th house forms a helpful sextile to Jupiter, anchoring your creative impulses in domestic stability or emotional honesty. Let your authentic voice shine, but keep one foot planted on solid ground.
+- **Turning into:** A pivot from grand creative staging to practical, localized project management.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Ruler Sun (14°30′ Sagittarius) is in the 5th house, trine Saturn (9th house). Jupiter (26°35′ Leo) occupies the 1st house, squaring the Moon (4th house, 4.63°).
+Sagittarius new moon activates your 5th house, while Jupiter holds your 1st house. Venus in the 4th house sextiles Jupiter, grounding creative fire within private, secure emotional boundaries.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Directing the spotlight → anchoring creative vision in disciplined execution</p>
+<p class="story-state"><strong>Story state:</strong> Anchoring creative vision in disciplined execution → balancing expansive creative drives with domestic reality</p>

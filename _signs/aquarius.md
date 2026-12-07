@@ -5,16 +5,16 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-07
+date: 2026-12-08
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Prototyping radical systems while avoiding gridlock.
-- **On the road:** Your co-ruler Uranus sits in your 5th house of creative risk, locked in a tight square with Mars (0.84°) and an opposition to Mercury. Innovation is messy today; brilliant breakthroughs are colliding with sudden operational hurdles in group settings or creative ventures. However, Saturn in your 3rd house keeps your immediate communications grounded, ensuring your wild experiments don't derail your daily sanity.
-- **Turning into:** A shift toward filtering disruptive ideas through practical constraints.
+- **Started as:** Designing decentralized grids → testing collective systems against unexpected disruptions
+- **On the road:** The new moon activates your 11th house of networks, community groups, and long-term ideals, bringing a fresh wave of collaborative potential. However, your modern co-ruler Uranus sits retrograde in your 5th house, locked in a direct opposition to Mercury in Sagittarius and squaring Mars. Creative projects or group dynamics are throwing unexpected curveballs at your schedule. Instead of forcing a rigid solution, lean into your natural adaptability to restructure the network on the fly.
+- **Turning into:** A transition from erratic group brainstorming to focused, practical prototyping.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Co-ruler Uranus (2°50′ Gemini R) transits the 5th house, squaring Mars (8th house, 0.84°) and opposing Mercury (11th house, 2.23°). Saturn (3rd house) sextiles Uranus (4.73°).
+Sagittarius stellium highlights your 11th house. Retrograde Uranus in your 5th house opposes Mercury and squares Mars, creating a high-voltage friction between creative expression and collective plans.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Prototyping radical systems → managing high-voltage creative friction</p>
+<p class="story-state"><strong>Story state:</strong> Testing collective systems against unexpected disruptions → turning network friction into decentralized resilience</p>
