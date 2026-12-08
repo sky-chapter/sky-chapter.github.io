@@ -5,16 +5,14 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2026-12-08
+date: 2026-12-09
 og_image: /assets/og-virgo.png
 ---
 
-- **Started as:** Sorting operational data → converting system jolts into operational fuel
-- **On the road:** You are ground zero for today's highest-voltage aspect: Mars in your 1st house is locked in a razor-sharp square with the Sagittarius new moon in your 4th house (0.11° orb). Domestic matters, family logistics, or deep-seated foundations are clashing directly with your drive for personal autonomy and precision. Unexpected disruptions at home require immediate, pragmatic troubleshooting. Your ruler Mercury, sitting in that same 4th house, opposes Uranus, ensuring that mental flexibility is your ultimate survival tool today.
-- **Turning into:** A transition from emergency household troubleshooting to a streamlined domestic routine.
+- **Started as:** Converting system jolts into operational fuel.
+- **On the road:** Mars in your first house is pushing you to take action, but the square from Mercury suggests you are feeling the friction of a system that isn't quite ready for your pace. Focus on fixing the foundational cracks in your home or internal base.
+- **Turning into:** A more robust, battle-tested architecture.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Mars anchors your 1st house, squaring the 4th-house Sagittarius new moon and Mercury with tight 0.1°-1.8° orbs. Mercury in the 4th opposes retrograde Uranus in the 10th house.
-
+Sun, Moon, Mercury in 4th house; Mars in 1st house. Mercury square Mars indicates that your internal plans are meeting external resistance.
 </details>
-<p class="story-state"><strong>Story state:</strong> Converting system jolts into operational fuel → repairing foundational cracks under high-pressure dynamics</p>
+<p class="story-state"><strong>Story state:</strong> Converting jolts into fuel → Repairing foundational cracks.</p>

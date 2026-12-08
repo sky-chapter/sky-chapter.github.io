@@ -5,16 +5,14 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-12-08
+date: 2026-12-09
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** Charting unknown territory → balancing expansive visions with sudden reality checks
-- **On the road:** A potent new moon lands directly in your 1st house, accompanied by the Sun and Mercury, marking your personal energetic reset of the year. You are brimming with vision and ideas, but this ignition comes with immediate friction: the moon squares Mars in your 10th house and opposes retrograde Uranus in your 7th house. Professional expectations or partnership demands are pushing back hard against your need for personal freedom. Treat these sudden roadblocks not as failures, but as calibration points for your next great leap.
-- **Turning into:** A transition from explosive self-assertion to strategic pacing and integration.
+- **Started as:** Expanding horizons while maintaining a sense of self.
+- **On the road:** The New Moon is in your first house—this is your personal reset. With Mercury here, you are the architect of your own narrative today. Be mindful of the square to Mars; don't let the desire for speed compromise your long-term integrity.
+- **Turning into:** A more focused, authentic personal direction.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Sun, Moon, and Mercury congregate in your 1st house. The Moon forms tight squares and oppositions to Mars (10th) and Uranus (7th), creating high-stakes friction between identity, career, and partnerships.
-
+Sun, Moon, Mercury in 1st house; Jupiter in 9th house. A powerful, identity-driven day that requires you to reconcile your vision with your current workload.
 </details>
-<p class="story-state"><strong>Story state:</strong> Balancing expansive visions with sudden reality checks → channeling personal reinvention through high-pressure career dynamics</p>
+<p class="story-state"><strong>Story state:</strong> Expanding horizons → Focusing on personal direction.</p>
