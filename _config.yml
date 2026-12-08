@@ -69,6 +69,9 @@ defaults:
 # Search Console: подтверждение уже настроено на уровне домена sok.lv.
 # Google tag snippet exactly as provided by the user (shared across sok.lv)
 google_tag_manager: "G-TJ0Y7GCCC3"
+aads_enabled: true
+aads_unit_id: "2464774"
+infolinks_enabled: false
 # google_site_verification: "CODE_FROM_SEARCH_CONSOLE"   # не нужен, SC по домену
 
 exclude:

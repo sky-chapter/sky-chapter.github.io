@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090B1A">
   <title>{{ page.title | default: site.title }} | {{ site.title }}</title>
   <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | truncate: 155 }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
@@ -59,10 +60,18 @@
   <main>
     {{ content }}
   </main>
+  {% if site.aads_enabled %}
+  <aside class="ad-slot ad-aads" aria-label="Sponsored placement">
+    <div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;">
+      <iframe data-aa="{{ site.aads_unit_id | default: '2464774' }}" src="//acceptable.a-ads.com/{{ site.aads_unit_id | default: '2464774' }}/?size=Adaptive"
+              style="border:0; padding:0; width:70%; height:auto; overflow:hidden;display: block;margin: auto" title="Advertisement"></iframe>
+    </div>
+  </aside>
+  {% endif %}
   <footer class="foot">
     <p>Reflection and entertainment, not a prediction or financial/medical/legal advice.</p>
     <p>New chapter daily at 10:00 UTC · <a href="{{ '/rss.xml' | relative_url }}">RSS</a> · <a href="{{ '/methodology#cookies' | relative_url }}">Cookies</a> · <a href="#" onclick="window.scCookieSettings();return false;">Cookie settings</a> · <a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></p>
-    <p class="family">sok.lv family: <strong>Sky Chapter</strong> — the real sky, one chapter a day · <a href="https://papersky.sok.lv/" rel="noopener">Paper Sky</a> — paper-only market notes · <a href="https://vita.sok.lv/" rel="noopener">Vita</a> — micronutrients, decoded</p>
+    <p class="family">sok.lv family: <strong>Sky Chapter</strong> — the real sky, one chapter a day · <a href="https://www.sok.lv/" rel="noopener">sok.lv</a> · <a href="https://be850.sok.lv/" rel="noopener">Book850</a> · <a href="https://eli5.sok.lv/" rel="noopener">ELI5</a> · <a href="https://papersky.sok.lv/" rel="noopener">Paper Sky</a> · <a href="https://vita.sok.lv/" rel="noopener">Vita</a> · <a href="https://www.sok.lv/privacy/" rel="noopener">Privacy</a></p>
   </footer>
 
   <div id="cookiebar" class="cookiebar" hidden>
