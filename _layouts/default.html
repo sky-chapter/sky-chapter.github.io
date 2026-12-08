@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=optional" rel="stylesheet">
   {% assign og_image = page.og_image | default: '/assets/og.png' %}
   <meta property="og:image" content="{{ og_image | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="{{ og_image | absolute_url }}">
   {% if page.url != '/' %}
   <script type="application/ld+json">
