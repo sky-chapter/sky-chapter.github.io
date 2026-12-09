@@ -5,14 +5,12 @@ glyph: "♎"
 element: air
 order: 7
 mask: "the negotiator"
-date: 2026-12-09
+date: 2026-12-10
 og_image: /assets/og-libra.png
 ---
 
-- **Started as:** Navigating the tension between diplomacy and blunt truth.
-- **On the road:** The New Moon in your third house is changing the way you negotiate. You’re finding that being direct—even if it feels slightly abrasive—is necessary to move the conversation forward. Venus in your second house helps you find value in these new, sharper interactions.
-- **Turning into:** A more honest, effective communication style.
-<details class="profi"><summary>Profi (tap)</summary>
-Sun, Moon, Mercury in 3rd house; Venus in 2nd house. Venus sextile Mars provides the necessary lubricant for your diplomatic efforts.
-</details>
-<p class="story-state"><strong>Story state:</strong> Navigating tension → Refining the message for better value.</p>
+- **Started as:** Harmonizing disparate interests.
+- **On the road:** Venus in your 2nd house is sextiling Mars, suggesting that your financial and value-based decisions are being influenced by the practical work you’re doing behind the scenes. You are learning that to reach a true agreement, you must first clear the clutter in your own internal processes.
+- **Turning into:** A move toward more assertive financial planning.
+<details class="profi"><summary>Profi (tap)</summary>Venus in Scorpio (2nd) sextile Mars in Virgo (12th).</details>
+<p class="story-state"><strong>Story state:</strong> Harmonizing disparate interests → Establishing firmer boundaries.</p>

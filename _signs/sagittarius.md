@@ -5,14 +5,12 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-12-09
+date: 2026-12-10
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** Expanding horizons while maintaining a sense of self.
-- **On the road:** The New Moon is in your first house—this is your personal reset. With Mercury here, you are the architect of your own narrative today. Be mindful of the square to Mars; don't let the desire for speed compromise your long-term integrity.
-- **Turning into:** A more focused, authentic personal direction.
-<details class="profi"><summary>Profi (tap)</summary>
-Sun, Moon, Mercury in 1st house; Jupiter in 9th house. A powerful, identity-driven day that requires you to reconcile your vision with your current workload.
-</details>
-<p class="story-state"><strong>Story state:</strong> Expanding horizons → Focusing on personal direction.</p>
+- **Started as:** Seeking a new horizon.
+- **On the road:** The Moon and Mercury in your 1st house indicate that your identity is currently under a microscope. The square to Neptune suggests you are feeling the weight of your own idealism. You are being asked to ground your travel plans—both literal and metaphorical—in the reality of your current commitments.
+- **Turning into:** A shift toward more concrete, step-by-step progress.
+<details class="profi"><summary>Profi (tap)</summary>Moon/Mercury in Sagittarius (1st) square Neptune in Aries (5th).</details>
+<p class="story-state"><strong>Story state:</strong> Seeking a new horizon → Grounding the journey.</p>

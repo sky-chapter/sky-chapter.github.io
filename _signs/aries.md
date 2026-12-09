@@ -5,14 +5,12 @@ glyph: "♈"
 element: fire
 order: 1
 mask: "the racer"
-date: 2026-12-09
+date: 2026-12-10
 og_image: /assets/og-aries.png
 ---
 
-- **Started as:** Mapping out long-range survival strategies.
-- **On the road:** With Saturn and Neptune retrograde in your first house, the urge to move fast is hitting a wall of internal review. The New Moon in your ninth house demands you zoom out, but Mercury’s opposition to Uranus reminds you that your current path is subject to sudden, unpredictable detours.
-- **Turning into:** A more deliberate, calculated sprint.
-<details class="profi"><summary>Profi (tap)</summary>
-Sun, Moon, Mercury in 9th house; Saturn and Neptune R in 1st. Mercury trine Saturn/Neptune creates a bridge between expansive ideas and structural reality.
-</details>
+- **Started as:** Mapping long-range survival.
+- **On the road:** With your ruler, Mars, in your 6th house, the pressure to optimize your daily output is intense. A square between Mercury and Mars suggests your thoughts are running faster than your schedule can accommodate. You’re trying to build a future, but the current structural maintenance in your 1st house (Saturn/Neptune) requires you to pause and check for cracks.
+- **Turning into:** A shift toward consolidating your physical energy.
+<details class="profi"><summary>Profi (tap)</summary>Mars in Virgo (6th) square Mercury in Sagittarius (9th). Saturn/Neptune in your 1st house.</details>
 <p class="story-state"><strong>Story state:</strong> Mapping long-range survival → Refining the route under pressure.</p>
