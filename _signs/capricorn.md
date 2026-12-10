@@ -5,12 +5,17 @@ glyph: "♑"
 element: earth
 order: 10
 mask: "the builder"
-date: 2026-12-10
+date: 2026-12-11
 og_image: /assets/og-capricorn.png
 ---
 
-- **Started as:** Strengthening the foundation.
-- **On the road:** Saturn, your ruler, is retrograde in your 4th house, trining Mercury. You are looking back at your foundations, reviewing the plans you laid out months ago. Today’s friction is a necessary part of the audit. You’re finding that the most solid structures are those that can withstand a bit of sudden, unpredictable change.
-- **Turning into:** A move toward reinforcing your core pillars.
-<details class="profi"><summary>Profi (tap)</summary>Saturn Rx in Aries (4th) trine Mercury in Sagittarius (12th).</details>
-<p class="story-state"><strong>Story state:</strong> Strengthening the foundation → Auditing structural integrity.</p>
+- **Started as:** Laying concrete foundations.
+- **On the road:** The Moon graces your first house today, shining a spotlight on your personal needs and emotional stamina. A square to your ruling planet, Saturn, tests your patience with lingering structural delays, but a supportive trine to Mars in your ninth house injects fresh, purposeful drive into your long-term goals. You are the architect of your own endurance; treat today's obstacles as load-bearing tests.
+- **Turning into:** Unshakable composure in the face of delays.
+<details class="profi"><summary>Profi (tap)</summary>
+
+- **Placements:** Sun (12th), Moon (1st), Mercury (12th), Venus (11th), Mars (9th), Jupiter (8th), Saturn (4th), Uranus (6th R), Neptune (4th R) in whole-sign houses.
+- **Key aspects:** Moon square Saturn (2.36°), Moon trine Mars (4.97°). Moon in the 1st brings emotional immediacy to personal endeavors.
+
+</details>
+<p class="story-state"><strong>Story state:</strong> Laying concrete foundations → Hardening structures against friction.</p>

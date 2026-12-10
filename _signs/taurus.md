@@ -5,12 +5,17 @@ glyph: "♉"
 element: earth
 order: 2
 mask: "the gardener"
-date: 2026-12-10
+date: 2026-12-11
 og_image: /assets/og-taurus.png
 ---
 
 - **Started as:** Pruning dead weight.
-- **On the road:** Venus, your ruler, is in your 7th house, sextiling Mars. You’re finding that your shared growth depends on how well you can negotiate the technical details of your partnerships. While the New Moon in your 8th house highlights the need for deep, transformative change, you are being asked to balance this with the pragmatic demands of your daily habits.
-- **Turning into:** A move toward stabilizing your shared resources.
-<details class="profi"><summary>Profi (tap)</summary>Venus in Scorpio (7th) sextile Mars in Virgo (5th). Mercury in Sagittarius (8th).</details>
+- **On the road:** Your ruling planet, Venus, sits quietly in your solar seventh house of partnerships, locking into a precise, harmonious sextile with Mars in your fifth house of creative risk. This is a day for collaborative troubleshooting. If a creative project or shared venture hit a snag, a calm conversation with a partner clears the weeds without uprooting the garden. Trust the slow, deliberate work of mutual adjustment.
+- **Turning into:** Deeper trust in collaborative systems.
+<details class="profi"><summary>Profi (tap)</summary>
+
+- **Placements:** Sun (8th), Moon (9th), Mercury (8th), Venus (7th), Mars (5th), Jupiter (4th), Saturn (12th), Uranus (2nd R), Neptune (12th R) in whole-sign houses.
+- **Key aspects:** Venus sextile Mars (0.65°). Venus in the 7th highlights interpersonal balance and practical compromise.
+
+</details>
 <p class="story-state"><strong>Story state:</strong> Pruning dead weight → Stabilizing shared growth.</p>
