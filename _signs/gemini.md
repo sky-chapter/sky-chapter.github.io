@@ -5,17 +5,16 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2026-12-11
+date: 2026-12-12
 og_image: /assets/og-gemini.png
 ---
 
-- **Started as:** Navigating feedback loops.
-- **On the road:** Your ruling planet, Mercury, is currently busy in your seventh house, squaring Mars and opposing Uranus in your first house. The signals are crossing, and the airwaves are crackling with unexpected technical static or sudden demands from collaborators. You are catching every piece of stray interference, forcing you to filter out the noise and refine your messaging before it short-circuits.
-- **Turning into:** Sharper, more selective transmission channels.
+- **Started as:** Absorbing shocks into a clearer signal.
+- **On the road:** Your ruler Mercury in your 7th house faces off against [retrograde](/notes/retrograde) Uranus right in your 1st house, bringing a flurry of incoming messages and sudden shifts in conversation. However, Mercury’s grounding trine to Saturn in your 11th house of networks keeps you from spinning out. Instead of reacting to every twitch in the wire, you are filtering out chatter, leaning on reliable allies, and securing your base of operations from the inside out.
+- **Turning into:** Turning chaotic feedback into a streamlined strategy for shared resources.
 <details class="profi"><summary>Profi (tap)</summary>
 
-- **Placements:** Sun (7th), Moon (8th), Mercury (7th), Venus (6th), Mars (4th), Jupiter (3rd), Saturn (11th), Uranus (1st R), Neptune (11th R) in whole-sign houses.
-- **Key aspects:** Mercury square Mars (1.75°), Mercury opposition Uranus (4.03°), Mars square Uranus (2.28°). Uranus in the 1st brings high volatility to self-expression.
+Ruler Mercury at 8°14′ Sagittarius (7th house) opposes Uranus R at 2°38′ Gemini (1st house, orb 5.61°), squares Mars in 4th house (Virgo 5°15′, orb 2.99°), and trines Saturn in 11th house (Aries 7°33′, orb 0.68°). Uranus R also sextiles Neptune R in 11th house (1°14′, orb 1.4°).
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Navigating feedback loops → Absorbing shocks into a clearer signal.</p>
+<p class="story-state"><strong>Story state:</strong> Absorbing shocks into a clearer signal → Sorting noise from dependable network structural support.</p>

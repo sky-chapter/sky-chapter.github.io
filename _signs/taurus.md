@@ -5,17 +5,16 @@ glyph: "♉"
 element: earth
 order: 2
 mask: "the gardener"
-date: 2026-12-11
+date: 2026-12-12
 og_image: /assets/og-taurus.png
 ---
 
-- **Started as:** Pruning dead weight.
-- **On the road:** Your ruling planet, Venus, sits quietly in your solar seventh house of partnerships, locking into a precise, harmonious sextile with Mars in your fifth house of creative risk. This is a day for collaborative troubleshooting. If a creative project or shared venture hit a snag, a calm conversation with a partner clears the weeds without uprooting the garden. Trust the slow, deliberate work of mutual adjustment.
-- **Turning into:** Deeper trust in collaborative systems.
+- **Started as:** Stabilizing shared growth.
+- **On the road:** Your ruler Venus, nestled in your 7th house of partnerships, forms an exceptionally tight [sextile](/notes/aspects) to Mars in your 5th house of creative execution. Yesterday’s financial or relational recalibration resolves into actionable trust today. You don't need grand declarations—just small, deliberate actions that demonstrate reliability. Even as unexpected financial quirks pop up through Uranus [retrograde](/notes/retrograde) in your 2nd house, your steady hands keep the underlying project grounded and flourishing.
+- **Turning into:** Looking toward broader horizons as collaborative commitments solidify.
 <details class="profi"><summary>Profi (tap)</summary>
 
-- **Placements:** Sun (8th), Moon (9th), Mercury (8th), Venus (7th), Mars (5th), Jupiter (4th), Saturn (12th), Uranus (2nd R), Neptune (12th R) in whole-sign houses.
-- **Key aspects:** Venus sextile Mars (0.65°). Venus in the 7th highlights interpersonal balance and practical compromise.
+Ruler Venus at 5°04′ Scorpio (7th house) sextiles Mars at 5°15′ Virgo (5th house, orb 0.18°). Uranus R sits in 2nd house Gemini (2°38′), forming a square to Mars (orb 2.62°). Moon in 9th house Capricorn (21°43′) encourages long-range philosophical alignment.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Pruning dead weight → Stabilizing shared growth.</p>
+<p class="story-state"><strong>Story state:</strong> Stabilizing shared growth → Weaving quiet trust into creative momentum.</p>

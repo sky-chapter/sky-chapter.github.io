@@ -5,17 +5,16 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-12-11
+date: 2026-12-12
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** Charting uncharted territory.
-- **On the road:** The Sun and Mercury travel together in your first house, filling your mind with expansive plans and big ideas. However, Mercury’s tight trine to Saturn in your fifth house grounds your vision into a practical blueprint, while a square to Mars injects some sudden, urgent friction into your daily routine. You have the map, but today requires you to patch the potholes before you hit the highway.
-- **Turning into:** A road-tested version of your grandest theory.
+- **Started as:** Navigating feedback loops.
+- **On the road:** With both the Sun and Mercury filling your 1st house, your vision is front and center. Mercury’s steady trine to Saturn in your 5th house channels your expansive ideas into realistic, actionable steps. Meanwhile, Mars high in your 10th house of career works quietly with Venus in your 12th house to handle delicate professional negotiations. Stay focused on the concrete blueprint, and don't let temporary static from open opponents derail your progress.
+- **Turning into:** Grounding bold personal declarations into daily financial habits.
 <details class="profi"><summary>Profi (tap)</summary>
 
-- **Placements:** Sun (1st), Moon (2nd), Mercury (1st), Venus (12th), Mars (10th), Jupiter (9th), Saturn (5th), Uranus (7th R), Neptune (5th R) in whole-sign houses.
-- **Key aspects:** Mercury trine Saturn (0.85°), Mercury square Mars (1.75°), Mercury opposition Uranus (4.03°). Sun and Mercury in the 1st highlight personal agency and intellect.
+Sun (19°35′) and Mercury (8°14′) occupy 1st house Sagittarius. Mercury trines Saturn in 5th house (Aries 7°33′, orb 0.68°), opposes Uranus R in 7th house (Gemini 2°38′, orb 5.61°), and squares Mars in 10th house (Virgo 5°15′, orb 2.99°). Ruler Jupiter at 26°38′ Leo (9th house) trines Sun (orb 7.06°).
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Charting uncharted territory → Testing the mechanics of belief.</p>
+<p class="story-state"><strong>Story state:</strong> Navigating feedback loops → Grounding big vision through structured creative discipline.</p>

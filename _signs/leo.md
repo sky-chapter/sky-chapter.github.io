@@ -5,17 +5,16 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-11
+date: 2026-12-12
 og_image: /assets/og-leo.png
 ---
 
-- **Started as:** Anchoring vision.
-- **On the road:** Jupiter swells comfortably in your first house, encouraging grand ideas and big-picture theatricality, but the rest of the sky demands administrative proof. With planets clustered in your fifth and sixth houses, your creative impulses are running headlong into practical deadlines. Treat today's minor workflow blocks not as a rejection of your brilliance, but as the scaffolding required to build a permanent stage.
-- **Turning into:** A more pragmatic approach to creative production.
+- **Started as:** Balancing expansion with domestic reality.
+- **On the road:** Your ruler the Sun moves through your 5th house of creative joy, drawing energy from a broad trine to Jupiter in your 1st house. But today's real magic happens behind the scenes: Mars in your 2nd house of resources works hand-in-hand with Venus in your 4th house of home. Real confidence comes not from applause, but from knowing your practical affairs are shipshape. A small, smart adjustment to your budget or living space brings deep satisfaction.
+- **Turning into:** Translating grounded internal security into structured, daily productivity.
 <details class="profi"><summary>Profi (tap)</summary>
 
-- **Placements:** Sun (5th), Moon (6th), Mercury (5th), Venus (4th), Mars (2nd), Jupiter (1st), Saturn (9th), Uranus (11th R), Neptune (9th R) in whole-sign houses.
-- **Key aspects:** Jupiter in the 1st house expands personal presence, while 6th-house Moon requires daily service checks.
+Ruler Sun at 19°35′ Sagittarius (5th house) trines Jupiter in 1st house (Leo 26°38′, orb 7.06°). Mars at 5°15′ Virgo (2nd house) sextiles Venus at 5°04′ Scorpio (4th house, orb 0.18°). Jupiter squares Uranus R in 11th house (Gemini 2°38′, orb 5.99°).
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Anchoring vision → Balancing expansion with domestic reality.</p>
+<p class="story-state"><strong>Story state:</strong> Balancing expansion with domestic reality → Anchoring personal creative drive in practical security.</p>

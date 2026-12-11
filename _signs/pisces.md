@@ -5,17 +5,16 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-11
+date: 2026-12-12
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Translating intuition into form.
-- **On the road:** Your traditional ruler, Jupiter, expands possibilities from your sixth house of daily labor, while your modern ruler, Neptune, retrogrades in your first house. A supportive sextile between Uranus and Neptune offers a quiet, inventive undercurrent that helps you bridge imaginative ideals with practical execution. You do not need to force the outcome today; let the subtle currents carry your work where it needs to go.
-- **Turning into:** Quiet alignment between intuition and routine.
+- **Started as:** Balancing nesting and demands.
+- **On the road:** Your ruler Neptune [retrograde](/notes/retrograde) in your 2nd house maintains a soft, long-term harmony with Uranus in your 4th house, prompting you to redefine what personal security really means. Today, practical action takes over: Mars in your 7th house of partnerships sextiles Venus in your 9th house, making collaborative planning smooth and effective. Mercury in your 10th house trines Saturn in your 2nd house, anchoring your public reputation in real, undeniable competence.
+- **Turning into:** Bringing quiet, visionary goals out into active collaborative commitments.
 <details class="profi"><summary>Profi (tap)</summary>
 
-- **Placements:** Sun (10th), Moon (11th), Mercury (10th), Venus (9th), Mars (7th), Jupiter (6th), Saturn (2nd), Uranus (4th R), Neptune (1st R) in whole-sign houses.
-- **Key aspects:** Uranus sextile Neptune (1.43°). Neptune in the 1st R prompts deep, intuitive self-reflection.
+Ruler Neptune R at 1°14′ Aries (2nd house) sextiles Uranus R in 4th house (Gemini 2°38′, orb 1.4°). Saturn in 2nd house (Aries 7°33′) trines Mercury in 10th house (Sagittarius 8°14′, orb 0.68°). Mars in 7th house (Virgo 5°15′) sextiles Venus in 9th house (Scorpio 5°04′, orb 0.18°).
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Translating intuition into form → Weaving imagination into daily habits.</p>
+<p class="story-state"><strong>Story state:</strong> Balancing nesting and demands → Grounding abstract vision into solid professional agreements.</p>
