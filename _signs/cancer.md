@@ -5,16 +5,14 @@ glyph: "♋"
 element: water
 order: 4
 mask: "the keeper of the hearth"
-date: 2026-12-12
+date: 2026-12-13
 og_image: /assets/og-cancer.png
 ---
 
 - **Started as:** Weeding out chaotic habits.
-- **On the road:** With the Moon lighting up your 7th house of key relationships, your attention turns toward the people who hold up your world. Mars in your 3rd house of communication connects effortlessly with Venus in your 5th house of expression, giving your words a warm yet practical authority. If work routines in your 6th house feel scattered, today’s supportive aspects help you set firm, gentle boundaries that protect your peace and clarify expectations.
-- **Turning into:** Consolidating joint agreements into solid, lasting commitments.
+- **On the road:** The Moon, your ruler, is in your 8th house, pulling you toward the deeper, more complex layers of your shared commitments. You are noticing where the "weeds" were actually protecting something valuable.
+- **Turning into:** A shift toward emotional economy.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Moon rules Cancer, located today in 7th house (Capricorn 21°43′). Venus in 5th house (Scorpio 5°04′) sextiles Mars in 3rd house (Virgo 5°15′, orb 0.18°). Sun (19°35′) and Mercury (8°14′) occupy 6th house Sagittarius. Saturn sits in 10th house Aries (7°33′).
-
+Moon in Aquarius (8th) sextile Neptune (10th) suggests a refined intuition regarding your career path. The square to Venus (5th) indicates a minor friction between your creative desires and your shared financial or emotional obligations.
 </details>
-<p class="story-state"><strong>Story state:</strong> Weeding out chaotic habits → Establishing steady boundary lines in key partnerships.</p>
+<p class="story-state"><strong>Story state:</strong> Establishing steady boundary lines → Recognizing the value in what you previously discarded.</p>
