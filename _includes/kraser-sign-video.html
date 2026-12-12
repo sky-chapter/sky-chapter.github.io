@@ -1,0 +1,10 @@
+{% assign kv = site.data.kraser_sign_videos[page.slug] %}
+{% if kv and kv.video_id %}
+<section class="kraser-video" aria-label="Watch @kraser Zodiac Explainer" style="margin:1.35rem 0;padding:1.1rem 1.25rem;border:1px solid rgba(148,163,184,.25);border-radius:12px">
+  <h2>@kraser Zodiac Companion</h2>
+  <p><strong><a href="{{ kv.watch_in_playlist_url }}" target="_blank" rel="noopener noreferrer">{{ kv.title }}</a></strong> &middot; <a href="https://www.youtube.com/playlist?list=PLJP9GYIJmreY" target="_blank" rel="noopener noreferrer">Astrology Playlist &rarr;</a></p>
+  <div style="aspect-ratio:16/9;margin:.75rem 0">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ kv.video_id }}" title="{{ kv.title }}" loading="lazy" style="width:100%;height:100%;border:0;border-radius:10px" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </div>
+</section>
+{% endif %}
