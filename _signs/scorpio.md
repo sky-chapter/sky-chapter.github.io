@@ -5,14 +5,14 @@ glyph: "♏"
 element: water
 order: 8
 mask: "the investigator"
-date: 2026-12-13
+date: 2026-12-14
 og_image: /assets/og-scorpio.png
 ---
 
-- **Started as:** Uncovering the truth behind the noise.
-- **On the road:** With Venus in your 1st house, your presence is magnetic and your focus is sharp. The sextile to Mars in your 11th house means your investigations are now actively helping your team or community.
-- **Turning into:** A more collaborative approach to your findings.
+- **Started as:** Stress-testing plans through partnership.
+- **On the road:** Venus is in your first house, making you the magnetic center of the room. Mars, your traditional ruler, is in your eleventh house, pushing you to take your private investigations and apply them to a group goal. You are finding that your personal insights are the missing piece for the team.
+- **Turning into:** A more influential team member.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus in Scorpio (1st) sextile Mars in Virgo (11th) is a highly efficient aspect for group projects. The Moon in the 4th house provides a grounded, intuitive base for your investigative work.
+Mars (ruler) in Virgo (11th house) sextile Venus in Scorpio (1st house).
 </details>
-<p class="story-state"><strong>Story state:</strong> Uncovering the truth → Applying investigations to community benefit.</p>
+<p class="story-state"><strong>Story state:</strong> Stress-testing plans → Leading through insight.</p>

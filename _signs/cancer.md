@@ -5,14 +5,14 @@ glyph: "♋"
 element: water
 order: 4
 mask: "the keeper of the hearth"
-date: 2026-12-13
+date: 2026-12-14
 og_image: /assets/og-cancer.png
 ---
 
-- **Started as:** Weeding out chaotic habits.
-- **On the road:** The Moon, your ruler, is in your 8th house, pulling you toward the deeper, more complex layers of your shared commitments. You are noticing where the "weeds" were actually protecting something valuable.
-- **Turning into:** A shift toward emotional economy.
+- **Started as:** Establishing steady boundary lines.
+- **On the road:** The Moon, your ruler, moves through Aquarius in your eighth house, pushing you to analyze the resources you share with others. You are looking at the 'bones' of your commitments. The pressure to renovate your internal systems is high, but the result will be a more resilient foundation.
+- **Turning into:** A deeper understanding of shared value.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in Aquarius (8th) sextile Neptune (10th) suggests a refined intuition regarding your career path. The square to Venus (5th) indicates a minor friction between your creative desires and your shared financial or emotional obligations.
+Moon (ruler) in Aquarius (8th house).
 </details>
-<p class="story-state"><strong>Story state:</strong> Establishing steady boundary lines → Recognizing the value in what you previously discarded.</p>
+<p class="story-state"><strong>Story state:</strong> Establishing boundaries → Auditing shared resources.</p>

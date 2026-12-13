@@ -5,14 +5,14 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-12-13
+date: 2026-12-14
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** Mapping new territory.
-- **On the road:** The Sun and Mercury in your 1st house make you the center of the narrative today. Mercury’s trine to Saturn suggests that your ideas are finally gaining the structural weight they need to be taken seriously.
-- **Turning into:** A more disciplined approach to your grand vision.
+- **Started as:** Calculating the long-term wind resistance.
+- **On the road:** Mercury in your first house is trining Saturn, which is a rare gift for your usually erratic pace. It allows you to ground your big-picture ideas into a concrete, actionable plan. You are finally building the ship you’ve been dreaming of sailing.
+- **Turning into:** A more structured approach to your journey.
 <details class="profi"><summary>Profi (tap)</summary>
-Sun/Mercury in Sagittarius (1st) trine Saturn in Aries (5th) is a powerful indicator of "manifestation through discipline." You are moving from dreaming to building.
+Jupiter (ruler) in Leo (9th house) trine Sun in Sagittarius (1st house). Mercury in Sagittarius (1st house) trine Saturn in Aries (5th house).
 </details>
-<p class="story-state"><strong>Story state:</strong> Mapping new territory → Turning vision into structured reality.</p>
+<p class="story-state"><strong>Story state:</strong> Calculating wind → Building the vessel.</p>

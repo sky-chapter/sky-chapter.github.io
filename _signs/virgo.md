@@ -5,14 +5,14 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2026-12-13
+date: 2026-12-14
 og_image: /assets/og-virgo.png
 ---
 
-- **Started as:** Repairing foundational cracks.
-- **On the road:** Mars in your 1st house is giving you the physical stamina to finish the repairs. The sextile from Venus in your 3rd house suggests that your communication style is becoming more diplomatic and effective—you are getting the right information to the right people.
-- **Turning into:** A more seamless integration of your daily systems.
+- **Started as:** Converting precision effort into repair.
+- **On the road:** Mars in your first house is the star of your show, and its sextile to Venus suggests that your self-improvement efforts are actually making you more attractive to partners. You are finding that fixing the small, broken parts of your routine has a massive ripple effect on your relationships.
+- **Turning into:** A more seamless integration of self and partner.
 <details class="profi"><summary>Profi (tap)</summary>
-Mars in Virgo (1st) square Uranus (10th) warns against rushing the final structural updates. Mercury in Sagittarius (4th) trine Saturn (8th) provides the long-term stability needed to anchor your domestic and work life.
+Mars (ruler) in Virgo (1st house) sextile Venus in Scorpio (3rd house).
 </details>
-<p class="story-state"><strong>Story state:</strong> Converting precision effort into repair → Integrating systems into a seamless whole.</p>
+<p class="story-state"><strong>Story state:</strong> Converting effort → Integrating systems.</p>

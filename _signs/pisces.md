@@ -5,14 +5,14 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-13
+date: 2026-12-14
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Anchoring intuition into practice.
-- **On the road:** Neptune, your ruler, is in your 1st house, sextiling Uranus. You are realizing that your dreams aren't just fantasies—they are blueprints for a new way of living. You are beginning to see the practical utility of your imagination.
-- **Turning into:** A more structured application of your vision.
+- **Started as:** Integrating systems into a seamless whole.
+- **On the road:** Neptune, your ruler, is in your second house, sextiling Uranus. This aspect is dreamy but surprisingly practical—it helps you see the 'value' in the intangible. You are finding ways to monetize your intuition or at least give it a concrete place in your daily budget.
+- **Turning into:** A more tangible expression of your intuition.
 <details class="profi"><summary>Profi (tap)</summary>
-Neptune in Aries (1st) sextile Uranus (4th) links your personal identity to your domestic security. The Moon in the 12th house suggests that the real work today is happening in the quiet, unseen corners of your life.
+Neptune (ruler) in Aries (2nd house) sextile Uranus in Gemini (4th house).
 </details>
-<p class="story-state"><strong>Story state:</strong> Anchoring intuition → Turning vision into a practical blueprint.</p>
+<p class="story-state"><strong>Story state:</strong> Integrating systems → Tangible intuition.</p>
