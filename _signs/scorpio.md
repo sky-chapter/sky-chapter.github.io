@@ -5,14 +5,14 @@ glyph: "♏"
 element: water
 order: 8
 mask: "the investigator"
-date: 2026-12-14
+date: 2026-12-15
 og_image: /assets/og-scorpio.png
 ---
 
-- **Started as:** Stress-testing plans through partnership.
-- **On the road:** Venus is in your first house, making you the magnetic center of the room. Mars, your traditional ruler, is in your eleventh house, pushing you to take your private investigations and apply them to a group goal. You are finding that your personal insights are the missing piece for the team.
-- **Turning into:** A more influential team member.
+- **Started as:** Uncovering the truth.
+- **On the road:** Venus is in your 1st house, lending you a magnetic, yet practical, air. Mars in your 11th house is driving you to connect with communities that share your vision. The investigation is shifting from "what is wrong?" to "how can we fix this together?"
+- **Turning into:** A more outward-facing, collaborative investigation.
 <details class="profi"><summary>Profi (tap)</summary>
-Mars (ruler) in Virgo (11th house) sextile Venus in Scorpio (1st house).
+Venus in 1st house, sextile Mars in 11th.
 </details>
-<p class="story-state"><strong>Story state:</strong> Stress-testing plans → Leading through insight.</p>
+<p class="story-state"><strong>Story state:</strong> Uncovering the truth → Networking for solutions.</p>

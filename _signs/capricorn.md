@@ -5,14 +5,14 @@ glyph: "♑"
 element: earth
 order: 10
 mask: "the builder"
-date: 2026-12-14
+date: 2026-12-15
 og_image: /assets/og-capricorn.png
 ---
 
-- **Started as:** Recognizing the value in what you previously discarded.
-- **On the road:** Saturn, your ruler, is in your fourth house of foundations, forming a stabilizing trine to Mercury. You are literally building your future by revisiting the blueprints of your past. Don't be afraid to pull an old, discarded idea back into the light; it’s finally ready for the spotlight.
-- **Turning into:** A more confident restoration of old systems.
+- **Started as:** Strengthening the structure.
+- **On the road:** With Saturn, your ruler, in your 4th house, you are focused on the foundation of your life. The Moon in your 2nd house asks you to look at your resources with a cool, detached eye. You aren't just building for today; you are building for the next decade.
+- **Turning into:** A more strategic approach to your assets.
 <details class="profi"><summary>Profi (tap)</summary>
-Saturn (ruler) in Aries (4th house) trine Mercury in Sagittarius (12th house).
+Saturn in 4th house, Moon in 2nd.
 </details>
-<p class="story-state"><strong>Story state:</strong> Recognizing value → Restoring foundations.</p>
+<p class="story-state"><strong>Story state:</strong> Strengthening the structure → Consolidating resources.</p>

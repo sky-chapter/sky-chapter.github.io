@@ -5,14 +5,14 @@ glyph: "♎"
 element: air
 order: 7
 mask: "the negotiator"
-date: 2026-12-14
+date: 2026-12-15
 og_image: /assets/og-libra.png
 ---
 
-- **Started as:** Finding the philosophy to match the change.
-- **On the road:** Venus, your ruler, is in your second house, emphasizing value and stability. You are negotiating for what you are worth, not just what you want. The current sky asks you to look at your resources with a cool, investigative eye.
-- **Turning into:** A more grounded assessment of your assets.
+- **Started as:** Balancing the scales.
+- **On the road:** Venus in your 2nd house is pushing you to value your own contributions. With Mars in your 12th, you are doing the quiet, behind-the-scenes work that makes the public negotiations possible. Don't underestimate the power of your private preparation.
+- **Turning into:** A more confident assertion of your worth.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus (ruler) in Scorpio (2nd house).
+Venus in 2nd house, sextile Mars in 12th.
 </details>
-<p class="story-state"><strong>Story state:</strong> Finding philosophy → Grounding assets.</p>
+<p class="story-state"><strong>Story state:</strong> Balancing the scales → Valuing the unseen labor.</p>

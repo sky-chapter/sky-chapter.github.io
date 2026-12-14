@@ -5,14 +5,14 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2026-12-14
+date: 2026-12-15
 og_image: /assets/og-gemini.png
 ---
 
-- **Started as:** Sorting noise from dependable support.
-- **On the road:** Your ruler, Mercury, is trine Saturn, giving your communications a weight and seriousness they’ve lacked. You are no longer just passing messages; you are cementing agreements. With Uranus in your first house, expect a sudden insight that challenges your usual way of presenting your ideas.
-- **Turning into:** A more authoritative voice.
+- **Started as:** Sorting noise.
+- **On the road:** Uranus in your 1st house is still shaking up your sense of self, and today’s square from Mars in your 4th house suggests that your home or foundational life is feeling the friction of that change. You are learning that to be effective, you must first quiet the internal noise before broadcasting your signal.
+- **Turning into:** A sharper focus on your core message.
 <details class="profi"><summary>Profi (tap)</summary>
-Mercury (ruler) in Sagittarius (7th house) trine Saturn in Aries (11th house). Uranus in Gemini (1st house).
+Uranus (R) in 1st house, square Mars in 4th.
 </details>
 <p class="story-state"><strong>Story state:</strong> Sorting noise → Solidifying authority.</p>

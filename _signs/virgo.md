@@ -5,14 +5,14 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2026-12-14
+date: 2026-12-15
 og_image: /assets/og-virgo.png
 ---
 
-- **Started as:** Converting precision effort into repair.
-- **On the road:** Mars in your first house is the star of your show, and its sextile to Venus suggests that your self-improvement efforts are actually making you more attractive to partners. You are finding that fixing the small, broken parts of your routine has a massive ripple effect on your relationships.
-- **Turning into:** A more seamless integration of self and partner.
+- **Started as:** Converting effort.
+- **On the road:** Mars is currently moving through your 1st house, giving you a surge of practical energy. The sextile to Venus suggests that your work is finally starting to feel like a craft rather than a chore. You are integrating your systems, ensuring that every detail has a purpose.
+- **Turning into:** A more seamless integration of your daily habits.
 <details class="profi"><summary>Profi (tap)</summary>
-Mars (ruler) in Virgo (1st house) sextile Venus in Scorpio (3rd house).
+Mars in 1st house, sextile Venus in 3rd.
 </details>
 <p class="story-state"><strong>Story state:</strong> Converting effort → Integrating systems.</p>

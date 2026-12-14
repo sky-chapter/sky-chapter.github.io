@@ -5,14 +5,14 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-14
+date: 2026-12-15
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Finding the philosophy to match the change.
-- **On the road:** With the Moon moving through your first house, your subjective experience is high-priority. You are seeing the world through a new lens, and it’s forcing you to reconcile your radical ideas with the practical limitations Saturn (your ruler) places on your communication.
-- **Turning into:** A more practical application of your vision.
+- **Started as:** Designing the future.
+- **On the road:** The Moon in your 1st house makes you the center of today’s atmospheric pressure. The opposition to Jupiter in your 7th house suggests that your revolutionary ideas are being tested by the people you work with. Don't fight the friction; use it to refine your design.
+- **Turning into:** A more tempered, effective way of leading change.
 <details class="profi"><summary>Profi (tap)</summary>
-Saturn (ruler) in Aries (3rd house). Moon in Aquarius (1st house).
+Moon in 1st house, opposing Jupiter in 7th.
 </details>
-<p class="story-state"><strong>Story state:</strong> Finding philosophy → Applying vision.</p>
+<p class="story-state"><strong>Story state:</strong> Designing the future → Refining the application.</p>
