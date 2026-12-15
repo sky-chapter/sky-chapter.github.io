@@ -5,14 +5,14 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-15
+date: 2026-12-16
 og_image: /assets/og-leo.png
 ---
 
-- **Started as:** Anchoring drive.
-- **On the road:** Jupiter in your 1st house is being challenged by the Moon. You want to shine, but the collective is asking for a reality check. The Sun’s trine to Jupiter offers a grace note—if you lead with authenticity rather than ego, the friction will transform into fuel for your creative engine.
-- **Turning into:** A more sustainable way of expressing your power.
+- **Started as:** Expanding through flexibility.
+- **On the road:** The Sun in your 5th house is trining Jupiter in your 1st. This is a powerful, expansive energy that wants to shine. Use this warmth to illuminate the parts of your project that felt stagnant yesterday.
+- **Turning into:** Greater confidence in your creative direction.
 <details class="profi"><summary>Profi (tap)</summary>
-Jupiter (R) in 1st house, opposing Moon in 7th, trine Sun in 5th.
+Sun in Sagittarius (5th) trine Jupiter in Leo (1st). The Sun’s square to Neptune in your 9th warns against over-idealizing the outcome; keep one foot on the ground.
 </details>
-<p class="story-state"><strong>Story state:</strong> Anchoring drive → Expanding through flexibility.</p>
+<p class="story-state"><strong>Story state:</strong> Expanding through flexibility → Solidifying creative authority.</p>

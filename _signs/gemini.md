@@ -5,14 +5,14 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2026-12-15
+date: 2026-12-16
 og_image: /assets/og-gemini.png
 ---
 
 - **Started as:** Sorting noise.
-- **On the road:** Uranus in your 1st house is still shaking up your sense of self, and today’s square from Mars in your 4th house suggests that your home or foundational life is feeling the friction of that change. You are learning that to be effective, you must first quiet the internal noise before broadcasting your signal.
-- **Turning into:** A sharper focus on your core message.
+- **On the road:** Mercury in your 7th house is squaring the Moon. You might feel like the information you are receiving is contradictory. Use this as a filter—if it doesn’t serve the long-term vision, let the signal fade.
+- **Turning into:** A more selective approach to your communications.
 <details class="profi"><summary>Profi (tap)</summary>
-Uranus (R) in 1st house, square Mars in 4th.
+Mercury in Sagittarius (7th) square Moon in Pisces (10th). Mars in your 4th square Uranus in your 1st creates a need to shake up your home-base routine.
 </details>
-<p class="story-state"><strong>Story state:</strong> Sorting noise → Solidifying authority.</p>
+<p class="story-state"><strong>Story state:</strong> Sorting noise → Filtering for clarity.</p>

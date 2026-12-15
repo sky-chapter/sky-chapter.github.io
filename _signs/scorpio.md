@@ -5,14 +5,14 @@ glyph: "♏"
 element: water
 order: 8
 mask: "the investigator"
-date: 2026-12-15
+date: 2026-12-16
 og_image: /assets/og-scorpio.png
 ---
 
-- **Started as:** Uncovering the truth.
-- **On the road:** Venus is in your 1st house, lending you a magnetic, yet practical, air. Mars in your 11th house is driving you to connect with communities that share your vision. The investigation is shifting from "what is wrong?" to "how can we fix this together?"
-- **Turning into:** A more outward-facing, collaborative investigation.
+- **Started as:** Partnering for growth.
+- **On the road:** Venus is in your 1st house, softening your usual intensity. You are magnetic today, attracting the right people to your cause. Trust the intuition that the Moon in your 5th house provides.
+- **Turning into:** A more authentic expression of your goals.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus in 1st house, sextile Mars in 11th.
+Venus in Scorpio (1st) trine Moon in Pisces (5th). Venus sextile Mars in your 11th shows your social circle is ready to support your vision.
 </details>
-<p class="story-state"><strong>Story state:</strong> Uncovering the truth → Networking for solutions.</p>
+<p class="story-state"><strong>Story state:</strong> Partnering for growth → Magnetizing your objectives.</p>

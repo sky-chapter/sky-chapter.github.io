@@ -5,14 +5,14 @@ glyph: "♋"
 element: water
 order: 4
 mask: "the keeper of the hearth"
-date: 2026-12-15
+date: 2026-12-16
 og_image: /assets/og-cancer.png
 ---
 
-- **Started as:** Establishing boundaries.
-- **On the road:** The Moon in your 8th house is demanding an audit of your shared energy. You are feeling the tug-of-war between your need for emotional security and the expansive, often chaotic, demands of your social circle. Use this tension to identify exactly which boundaries are serving you and which are merely outdated habits.
-- **Turning into:** A more refined sense of emotional autonomy.
+- **Started as:** Auditing shared resources.
+- **On the road:** Your ruler, the Moon, is in your 9th house of expansion. You are looking for a bigger picture, but the opposition to Mars reminds you that you cannot outrun your current responsibilities. Balance the dream with the data.
+- **Turning into:** A more philosophical approach to resource management.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in 8th house, opposing Jupiter in 2nd.
+Moon in Pisces (9th) opposition Mars in Virgo (3rd). The trine to Venus in your 5th suggests your creative output is currently your best asset.
 </details>
-<p class="story-state"><strong>Story state:</strong> Establishing boundaries → Auditing shared resources.</p>
+<p class="story-state"><strong>Story state:</strong> Auditing shared resources → Expanding through wisdom.</p>
