@@ -5,14 +5,16 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-16
+date: 2026-12-17
 og_image: /assets/og-leo.png
 ---
 
 - **Started as:** Expanding through flexibility.
-- **On the road:** The Sun in your 5th house is trining Jupiter in your 1st. This is a powerful, expansive energy that wants to shine. Use this warmth to illuminate the parts of your project that felt stagnant yesterday.
-- **Turning into:** Greater confidence in your creative direction.
+- **On the road:** Your ruler, the Sun, blazes in Sagittarius in your 5th house of creative expression, locked in a magnificent trine with retrograde Jupiter in your 1st house. Your personal charisma is magnetic, drawing admirers and allies alike. Yet, a square to Neptune hints that not every applause line leads where you want to go—keep your standards high.
+- **Turning into:** Solidified creative authority backed by genuine audience resonance.
 <details class="profi"><summary>Profi (tap)</summary>
-Sun in Sagittarius (5th) trine Jupiter in Leo (1st). The Sun’s square to Neptune in your 9th warns against over-idealizing the outcome; keep one foot on the ground.
+
+Sun in Sagittarius (5th house) rules Leo; trine Jupiter retrograde in Leo (1st house, orb 1.94°). This golden aspect magnifies personal confidence and expressive reach, tempered slightly by a wider square to Neptune.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Expanding through flexibility → Solidifying creative authority.</p>
+<p class="story-state"><strong>Story state:</strong> Expanding through flexibility → Shining with deliberate intent</p>

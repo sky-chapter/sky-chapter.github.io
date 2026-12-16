@@ -5,14 +5,16 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2026-12-16
+date: 2026-12-17
 og_image: /assets/og-virgo.png
 ---
 
 - **Started as:** Integrating systems.
-- **On the road:** Mars is in your 1st house, giving you a sharp, analytical edge. You are the architect today, but watch the square to Uranus—don't dismantle a system just because you're bored.
-- **Turning into:** A more refined, battle-tested methodology.
+- **On the road:** Your ruler Mercury sits in Sagittarius in your 4th house, turning your analytical gaze toward domestic foundations and private archives. Meanwhile, Mars in your 1st house forms a supportive sextile to Venus, giving you both the energy to fix what is broken and the grace to do it without alienating anyone.
+- **Turning into:** A pristine, well-oiled domestic engine ready for the weekend.
 <details class="profi"><summary>Profi (tap)</summary>
-Mars in Virgo (1st) square Uranus in Gemini (10th). Venus in your 3rd sextile Mars adds a diplomatic touch to your communication style.
+
+Mercury in Sagittarius (4th house) rules Virgo; Mars occupies the 1st house, forming a supportive sextile to Venus in Scorpio (3rd house, orb 2.5°), blending sharp physical execution with diplomatic local communication.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Integrating systems → Perfecting the structure.</p>
+<p class="story-state"><strong>Story state:</strong> Integrating systems → Fortifying the domestic base</p>

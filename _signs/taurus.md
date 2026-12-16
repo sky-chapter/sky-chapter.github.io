@@ -5,14 +5,16 @@ glyph: "♉"
 element: earth
 order: 2
 mask: "the gardener"
-date: 2026-12-16
+date: 2026-12-17
 og_image: /assets/og-taurus.png
 ---
 
 - **Started as:** Weaving trust.
-- **On the road:** Venus, your ruler, is in your 7th house, forming a beautiful trine to the Moon. Your relationships are the soil in which your current projects are growing. If you feel a need to change the watering schedule, do it with sensitivity rather than force.
-- **Turning into:** A deeper sense of partnership stability.
+- **On the road:** Your ruler Venus sits comfortably in Scorpio in your 7th house, forming a smooth sextile to Mars in your 5th. This bridges relational depth with creative execution. You are tending to collaborative plots where shared ideas need pruning and care rather than forced growth.
+- **Turning into:** Greater harmony in partnerships as cooperative channels open wide.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus in Scorpio (7th) trine Moon in Pisces (11th). Venus also sextiles Mars in your 5th, suggesting creative collaboration is highly favored.
+
+Venus in Scorpio (7th house) rules Taurus; sextile Mars in Virgo (5th house, orb 2.5°). This aspect links interpersonal commitments directly to calculated, tactile creative output.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Weaving trust → Cultivating collaborative growth.</p>
+<p class="story-state"><strong>Story state:</strong> Weaving trust → Cultivating relational roots</p>

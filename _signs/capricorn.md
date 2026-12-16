@@ -5,14 +5,16 @@ glyph: "♑"
 element: earth
 order: 10
 mask: "the builder"
-date: 2026-12-16
+date: 2026-12-17
 og_image: /assets/og-capricorn.png
 ---
 
-- **Started as:** Auditing shared resources.
-- **On the road:** Saturn, your ruler, is in your 4th house. You are currently focused on the foundation of your operations. The Moon in your 3rd house suggests that your current communication with your team is the key to stability.
-- **Turning into:** A sturdier, more reliable internal support system.
+- **Started as:** Strengthening the framework.
+- **On the road:** Your ruler Saturn holds ground in Aries in your 4th house, presiding over foundational repairs and structural reinforcement at home. As Uranus in your 5th house forms a supportive sextile, unexpected creative or recreational sparks enliven your disciplined routines.
+- **Turning into:** A sturdy, revitalized base that accommodates unexpected inspiration.
 <details class="profi"><summary>Profi (tap)</summary>
-Saturn in Aries (4th) sextile Uranus in Gemini (6th). The Moon in your 3rd house makes this a day for clear, direct, and empathetic talk.
+
+Saturn in Aries (4th house) rules Capricorn, forming a sextile to Uranus retrograde in Gemini (5th house, orb 5.15°). This links traditional structural discipline with sudden, innovative creative pivots.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Auditing shared resources → Fortifying the base.</p>
+<p class="story-state"><strong>Story state:</strong> Strengthening the framework → Innovating from solid ground</p>
