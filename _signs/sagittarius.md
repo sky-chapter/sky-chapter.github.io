@@ -5,16 +5,14 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-12-17
+date: 2026-12-18
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** Venturing into wider horizons.
-- **On the road:** With the Sun and Mercury both traveling through your 1st house, your voice carries weight and your personal narrative takes center stage. A glowing trine to retrograde Jupiter in your 9th house expands your vision, while a square from the Pisces Moon checks your enthusiasm against emotional realities at home.
-- **Turning into:** Grounded wisdom that balances grand theories with local truths.
+- **Started as:** Aligning your vision with your current reality.
+- **On the road:** The Sun and Mercury in your first house are trining Jupiter in your ninth. You are feeling expansive, but the Sun’s square to Neptune reminds you that if your vision isn't grounded, it’s just a mirage. Keep your feet on the ground while your eyes are on the horizon.
+- **Turning into:** A focus on the practical application of your grand ideas.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Jupiter retrograde in Leo (9th house) rules Sagittarius; Sun and Mercury occupy the 1st house. Sun trines Jupiter (orb 1.94°) while squaring the Moon in Pisces (4th house, orb 2.77°), creating a bridge between broad philosophy and domestic roots.
-
+Sun/Mercury in 1st house. Sun trine Jupiter (9th house) is expansive; Sun square Neptune (1st house) requires reality-testing.
 </details>
-<p class="story-state"><strong>Story state:</strong> Venturing into wider horizons → Bridging vision and base</p>
+<p class="story-state"><strong>Story state:</strong> Defining the vision → Grounding the journey</p>

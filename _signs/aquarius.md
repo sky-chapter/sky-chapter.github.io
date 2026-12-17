@@ -5,16 +5,14 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-17
+date: 2026-12-18
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Prototyping new networks.
-- **On the road:** Saturn anchors your 3rd house of communication and local connections, keeping your experimental ideas tethered to practical delivery schedules. Your modern co-ruler Uranus retrograde in your 4th house squares Mars, bringing sudden domestic adjustments that require quick, inventive thinking.
-- **Turning into:** A resilient communication web capable of absorbing sudden shifts.
+- **Started as:** Reimagining the way your community functions.
+- **On the road:** Your ruler, Uranus, is being hit by a square from Mars. This is a call to action. You cannot just theorize about the future; you have to build the prototype today. It might be messy, but it will be real.
+- **Turning into:** A stabilizing phase where you refine the prototype.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Saturn in Aries (3rd house) rules Aquarius; Uranus retrograde in Gemini (4th house) squares Mars in Virgo (8th house, orb 4.21°), pitting sudden home-front adjustments against meticulous shared obligations.
-
+Uranus (R) in 5th house. Mars (8th house) square Uranus. Creative tension requires practical execution.
 </details>
-<p class="story-state"><strong>Story state:</strong> Prototyping new networks → Adapting infrastructural nodes</p>
+<p class="story-state"><strong>Story state:</strong> Brainstorming the future → Building the prototype</p>

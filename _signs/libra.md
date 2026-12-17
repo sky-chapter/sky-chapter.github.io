@@ -5,16 +5,14 @@ glyph: "♎"
 element: air
 order: 7
 mask: "the negotiator"
-date: 2026-12-17
+date: 2026-12-18
 og_image: /assets/og-libra.png
 ---
 
-- **Started as:** Cultivating collaborative growth.
-- **On the road:** Your ruler Venus rests in Scorpio in your 2nd house, anchoring your value systems in tangible assets and self-worth. The harmonious sextile to Mars in your 12th house suggests that behind-the-scenes adjustments to your budget or material security are paying off quietly and effectively.
-- **Turning into:** Greater financial confidence as hidden leaks are successfully patched.
+- **Started as:** Balancing the scales of your immediate environment.
+- **On the road:** With the Moon in your seventh house, your focus is entirely on the "other." You are mediating a conflict or finding a middle ground between two opposing forces. Your ruler, Venus, in your second house, ensures that your values remain protected throughout the process.
+- **Turning into:** A shift from mediating others to reconciling your own needs.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Venus in Scorpio (2nd house) rules Libra; sextile Mars in Virgo (12th house, orb 2.5°). Financial and material values receive a boost from quiet, disciplined background operations.
-
+Moon in 7th house (partnerships). Venus in 2nd house (resources/values).
 </details>
-<p class="story-state"><strong>Story state:</strong> Cultivating collaborative growth → Securing material foundations</p>
+<p class="story-state"><strong>Story state:</strong> Mediating conflict → Establishing personal value</p>

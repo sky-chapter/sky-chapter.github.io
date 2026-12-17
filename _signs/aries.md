@@ -5,16 +5,14 @@ glyph: "♈"
 element: fire
 order: 1
 mask: "the racer"
-date: 2026-12-17
+date: 2026-12-18
 og_image: /assets/og-aries.png
 ---
 
-- **Started as:** Refining the route.
-- **On the road:** With your ruler Mars stationed in practical Virgo in your 6th house, your natural instinct for raw speed encounters a meticulous checklist. Meanwhile, Saturn and Neptune hold firm in your 1st house, demanding structural integrity over impulsive leaps. A square between the Sagittarius Sun and Neptune can blur horizons, but your discipline keeps your wheels on the asphalt.
-- **Turning into:** A sharper focus on daily mechanics as the week's tension eases.
+- **Started as:** Assessing the structural integrity of your personal pace.
+- **On the road:** With the Moon, Saturn, and Neptune all currently occupying your first house, you are the epicenter of today’s firestorm. You feel the weight of responsibility (Saturn) merging with the drive to act (Moon). It is a day for decisive, no-nonsense movement.
+- **Turning into:** A moment of pause to ensure your speed doesn't outrun your vision.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Mars in Virgo (6th house) rules Aries; Saturn and Neptune occupy the 1st house. Sun in Sagittarius (9th house) squares Neptune (1st house, orb 6.57°), challenging idealistic momentum with hard structural limits.
-
+Moon, Saturn, and Neptune in 1st house. Moon conjunct Saturn/Neptune creates a dense, serious energy. Moon sextile Uranus (3rd house) provides the spark of innovation.
 </details>
-<p class="story-state"><strong>Story state:</strong> Refining the route → Grounding the sprint</p>
+<p class="story-state"><strong>Story state:</strong> Refining the route → Committing to the sprint</p>
