@@ -5,14 +5,16 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2026-12-18
+date: 2026-12-19
 og_image: /assets/og-virgo.png
 ---
 
-- **Started as:** Integrating systems for long-term stability.
-- **On the road:** Mars in your first house is the engine of your day. It is sextile Venus in your third, making your communication sharp and effective. You aren't just archiving data; you are weaponizing it to clear away obstacles.
-- **Turning into:** A period of rest for the systems you've just overhauled.
+- **Started as:** Integrating systems
+- **On the road:** Ruler Mercury sits in your 4th house alongside the Sun, focusing your analytical eye on domestic foundations, family logistics, or deep-seated operational roots. Meanwhile, Mars in your 1st house forms a supportive sextile to Venus in your 3rd house (3.73°), giving your physical execution and local communications a clean, highly efficient edge.
+- **Turning into:** A systems check that proves your newly organized routines can handle increased external traffic.
 <details class="profi"><summary>Profi (tap)</summary>
-Mars in 1st house. Venus (3rd house) sextile Mars. Direct, precise communication.
+
+Mars at 7°08′ Virgo (1st house) sextiles Venus at 10°52′ Scorpio (3rd house) with a 3.73° orb. Mercury and Sun occupy the 4th house, anchoring analytical focus in home and foundational systems.
+
 </details>
 <p class="story-state"><strong>Story state:</strong> Integrating systems → Fortifying the domestic base</p>

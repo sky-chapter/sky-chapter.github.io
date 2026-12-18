@@ -5,14 +5,16 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-18
+date: 2026-12-19
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Reimagining the way your community functions.
-- **On the road:** Your ruler, Uranus, is being hit by a square from Mars. This is a call to action. You cannot just theorize about the future; you have to build the prototype today. It might be messy, but it will be real.
-- **Turning into:** A stabilizing phase where you refine the prototype.
+- **Started as:** Designing network architecture
+- **On the road:** Uranus in your 5th house is locked in a tense square with Mars in your 8th house (4.78°), injecting sudden friction into shared finances or creative partnerships. However, Uranus also forms a sweet sextile to Neptune in your 2nd house (1.12°), allowing you to intuitively navigate financial shifts with surprising innovation. Expect the unexpected in your creative projects.
+- **Turning into:** A sudden technical workaround that transforms creative friction into a breakthrough design.
 <details class="profi"><summary>Profi (tap)</summary>
-Uranus (R) in 5th house. Mars (8th house) square Uranus. Creative tension requires practical execution.
+
+Uranus at 2°22′ Gemini R (5th house) squares Mars at 7°08′ Virgo (8th house) with a 4.78° orb, and sextiles Neptune at 1°15′ Aries (3rd house) with a 1.12° orb. Saturn holds steady in your 3rd house.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Brainstorming the future → Building the prototype</p>
+<p class="story-state"><strong>Story state:</strong> Designing network architecture → Resolving creative friction</p>

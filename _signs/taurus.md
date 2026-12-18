@@ -5,14 +5,16 @@ glyph: "♉"
 element: earth
 order: 2
 mask: "the gardener"
-date: 2026-12-18
+date: 2026-12-19
 og_image: /assets/og-taurus.png
 ---
 
-- **Started as:** Tending to the deep, unseen roots of your professional life.
-- **On the road:** Your ruler, Venus, is in your seventh house, sextiling Mars in your fifth. This creates a brilliant synergy between your creative impulses and your partnerships. You aren't just working; you’re collaborating with people who actually amplify your output.
-- **Turning into:** A transition from internal contemplation to external negotiation.
+- **Started as:** Weaving trust
+- **On the road:** Ruler Venus occupies your 7th house in Scorpio, forming a constructive sextile to Mars in your 5th house. While the rest of the zodiac sprints through a fiery landscape, you are quietly shoring up collaborative foundations and making sure your creative investments have deep, healthy roots. Trust is built in the quiet mechanics of partnership today.
+- **Turning into:** An unexpected invitation to step out of the background garden and into a shared public spotlight.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus (7th house) sextile Mars (5th house). Focus on creative output through partnerships. Moon in 12th highlights subconscious processing.
+
+Venus at 10°52′ Scorpio (7th house) sextiles Mars at 7°08′ Virgo (5th house) with a 3.73° orb. The Moon paces your 12th house, suggesting internal processing while active negotiations unfold across the partnership axis.
+
 </details>
 <p class="story-state"><strong>Story state:</strong> Weaving trust → Cultivating relational roots</p>

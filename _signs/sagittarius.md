@@ -5,14 +5,16 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-12-18
+date: 2026-12-19
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** Aligning your vision with your current reality.
-- **On the road:** The Sun and Mercury in your first house are trining Jupiter in your ninth. You are feeling expansive, but the Sun’s square to Neptune reminds you that if your vision isn't grounded, it’s just a mirage. Keep your feet on the ground while your eyes are on the horizon.
-- **Turning into:** A focus on the practical application of your grand ideas.
+- **Started as:** Plotting the long-range trajectory
+- **On the road:** The Sun and Mercury both power through your 1st house, while the Sun forms that breathtakingly tight trine to Jupiter in your 9th house (0.12°). Your philosophical engine is firing on all cylinders. You aren't just imagining horizons today; you are building them in real-time. Watch out for a minor square from Neptune (4.54°), which asks you to double-check your map for mirages.
+- **Turning into:** A philosophical realization that grounds your grandest ideas into practical, actionable steps.
 <details class="profi"><summary>Profi (tap)</summary>
-Sun/Mercury in 1st house. Sun trine Jupiter (9th house) is expansive; Sun square Neptune (1st house) requires reality-testing.
+
+Sun at 26°42′ Sagittarius and Mercury at 19°03′ Sagittarius occupy the 1st house. Sun trines Jupiter at 26°35′ Leo R (9th house, 0.12° orb) and squares Neptune in the 4th house (4.54° orb).
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Defining the vision → Grounding the journey</p>
+<p class="story-state"><strong>Story state:</strong> Plotting the long-range trajectory → Grounding the vision</p>

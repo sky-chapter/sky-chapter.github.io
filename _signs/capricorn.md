@@ -5,14 +5,16 @@ glyph: "♑"
 element: earth
 order: 10
 mask: "the builder"
-date: 2026-12-18
+date: 2026-12-19
 og_image: /assets/og-capricorn.png
 ---
 
-- **Started as:** Laying the stones for a more resilient future.
-- **On the road:** With your ruler, Saturn, in your fourth house, you are working on the infrastructure of your life. The Moon’s presence here adds an emotional layer—you aren't just building walls; you are building a home.
-- **Turning into:** A shift toward outward growth after the foundation is set.
+- **Started as:** Fortifying the professional framework
+- **On the road:** Ruler Saturn sits in Aries in your 4th house, continuing its deep structural work on your domestic foundation and emotional roots. With the Moon lighting up your 4th house as well, your private world demands your immediate executive attention. The external world can wait; today is about making sure your home fortress is impenetrable.
+- **Turning into:** A quiet, durable sense of security that allows you to face upcoming professional hurdles with absolute calm.
 <details class="profi"><summary>Profi (tap)</summary>
-Saturn in 4th house (foundations/home). Moon conjunct Saturn adds emotional weight to domestic projects.
+
+Saturn at 7°37′ Aries and Neptune at 1°15′ Aries anchor your 4th house alongside the transiting Moon. Sun and Mercury sit tucked away in your 12th house, favoring behind-the-scenes planning over public spectacle.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Laying foundations → Solidifying the structure</p>
+<p class="story-state"><strong>Story state:</strong> Fortifying the professional framework → Securing domestic stability</p>

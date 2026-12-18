@@ -5,14 +5,16 @@ glyph: "♏"
 element: water
 order: 8
 mask: "the investigator"
-date: 2026-12-18
+date: 2026-12-19
 og_image: /assets/og-scorpio.png
 ---
 
-- **Started as:** Digging into the hidden layers of your daily routine.
-- **On the road:** Venus in your first house is your strongest asset today. As it sextiles Mars in your eleventh, your social network becomes the laboratory for your investigations. You are finding answers through collaboration, not isolation.
-- **Turning into:** A move toward synthesizing these findings into a new strategy.
+- **Started as:** Deepening personal power
+- **On the road:** With Venus stationed in your 1st house, your personal magnetism is undeniable, drawing supportive alliances right to your doorstep. The sextile from Venus to Mars in your 11th house connects your personal charm directly to your broader network and long-term goals. You are the architect of your own influential web today.
+- **Turning into:** A strategic reveal where a private project moves into the collaborative light.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus in 1st house. Mars (11th house) sextile Venus. Social networking as a tool for personal gain.
+
+Venus at 10°52′ Scorpio (1st house) sextiles Mars at 7°08′ Virgo (11th house) with a 3.73° orb. Sun and Mercury occupy your 2nd house of assets, driving practical focus on material stability.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Uncovering secrets → Strategizing the network</p>
+<p class="story-state"><strong>Story state:</strong> Deepening personal power → Expanding the network</p>
