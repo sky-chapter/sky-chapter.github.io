@@ -5,16 +5,14 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-19
+date: 2026-12-20
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Translating intuition into practice
-- **On the road:** Ruler Neptune anchors your 2nd house alongside Saturn in Aries, bringing a sobering, highly practical reality check to your material resources and values. Meanwhile, the Sun and Mercury transit your 10th house of career, pushing your imaginative visions directly into professional boardrooms. Your dreams are no longer optional fantasies; they have corporate deadlines.
-- **Turning into:** A firm boundary between your inner sanctuary and your public responsibilities.
+- **Started as:** Visualizing the outcome.
+- **On the road:** Neptune in your 1st house sextile Uranus invites you to dream big, but the Moon in Taurus provides the necessary reality check. You are moving from the ethereal into the physical. What can you build today that reflects your vision?
+- **Turning into:** A concrete manifestation of your dreams.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Neptune at 1°15′ Aries and Saturn at 7°37′ Aries occupy your 2nd house. Sun and Mercury transit your 10th house, linking career ambition directly to your core values and resource management.
-
+Neptune in Aries (1st) sextile Uranus in Gemini (4th). Moon in Taurus (3rd). Focus on localizing your dreams.
 </details>
-<p class="story-state"><strong>Story state:</strong> Translating intuition into practice → Solidifying career ambitions</p>
+<p class="story-state"><strong>Story state:</strong> Visualizing the outcome → Manifesting the vision</p>

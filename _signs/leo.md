@@ -5,16 +5,14 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-19
+date: 2026-12-20
 og_image: /assets/og-leo.png
 ---
 
-- **Started as:** Expanding through flexibility
-- **On the road:** You are the main character of today's skies as your ruler, the Sun, locks into a breathtakingly tight trine with Jupiter in your 1st house (0.12° orb!). This is pure, unadulterated expansion and personal charisma. Your vision is expansive, your confidence is magnetic, and whatever creative or intellectual horizon you aimed at yesterday is now fully lit up.
-- **Turning into:** The realization that maintaining this level of radiance requires pacing your energy against Jupiter's retrograde currents.
+- **Started as:** Expanding through flexibility.
+- **On the road:** The Sun’s trine to Jupiter in your 1st house is a massive green light for your personal brand. You are radiating, but the Moon in Taurus reminds you that even a star needs a solid sky to shine in. Don’t just burn bright; burn consistently.
+- **Turning into:** A more deliberate, structural approach to your creative projects.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Sun at 26°42′ Sagittarius (5th house) trines Jupiter at 26°35′ Leo R (1st house) with a razor-thin 0.12° orb. Jupiter squares Uranus in the 11th house (5.78°), adding a jolt of unexpected social dynamic.
-
+Sun in Sagittarius (5th) trine Jupiter in Leo (1st). Powerful alignment for self-expression and expansion.
 </details>
 <p class="story-state"><strong>Story state:</strong> Expanding through flexibility → Shining with deliberate intent</p>
