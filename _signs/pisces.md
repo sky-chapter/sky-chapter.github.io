@@ -5,14 +5,14 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-20
+date: 2026-12-21
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Visualizing the outcome.
-- **On the road:** Neptune in your 1st house sextile Uranus invites you to dream big, but the Moon in Taurus provides the necessary reality check. You are moving from the ethereal into the physical. What can you build today that reflects your vision?
-- **Turning into:** A concrete manifestation of your dreams.
+- **Started as:** Defining the dream.
+- **On the road:** Neptune in your 1st house is being squared by the Sun, challenging your sense of self against the demands of the world. Stay true to your intuition, but don't ignore the facts.
+- **Turning into:** A more grounded manifestation of your ideals.
 <details class="profi"><summary>Profi (tap)</summary>
-Neptune in Aries (1st) sextile Uranus in Gemini (4th). Moon in Taurus (3rd). Focus on localizing your dreams.
+Neptune (ruler) in 1st house; Sun in 10th house. Sun square Neptune (2.51°) tests the reality of your reputation.
 </details>
-<p class="story-state"><strong>Story state:</strong> Visualizing the outcome → Manifesting the vision</p>
+<p class="story-state"><strong>Story state:</strong> Defining the dream → Manifesting with clarity</p>

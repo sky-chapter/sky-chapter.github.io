@@ -5,14 +5,14 @@ glyph: "♏"
 element: water
 order: 8
 mask: "the investigator"
-date: 2026-12-20
+date: 2026-12-21
 og_image: /assets/og-scorpio.png
 ---
 
-- **Started as:** Deepening the inquiry.
-- **On the road:** Venus in your 1st house makes you magnetic, but the sextile to Mars suggests this power is best used to organize your team or network. You are the architect of the hidden structure, ensuring the foundation is sound before the next phase of the project begins.
-- **Turning into:** A more visible role in the collective strategy.
+- **Started as:** Uncovering hidden motives.
+- **On the road:** Venus in your 1st house is sextile Mars in your 11th, helping you harmonize your personal desires with your social goals. You are finding that your charm is an effective tool for group progress.
+- **Turning into:** A more strategic social presence.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus in Scorpio (1st) sextile Mars in Virgo (11th). Focus on the practical application of your influence.
+Venus (ruler) in 1st house; Mars in 11th house. Venus sextile Mars (5.03°) suggests effective social energy.
 </details>
-<p class="story-state"><strong>Story state:</strong> Deepening the inquiry → Strategizing for the long haul</p>
+<p class="story-state"><strong>Story state:</strong> Uncovering hidden motives → Aligning personal and social strategy</p>

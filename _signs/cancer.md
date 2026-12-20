@@ -5,14 +5,14 @@ glyph: "♋"
 element: water
 order: 4
 mask: "the keeper of the hearth"
-date: 2026-12-20
+date: 2026-12-21
 og_image: /assets/og-cancer.png
 ---
 
 - **Started as:** Auditing shared resources.
-- **On the road:** The Moon in your 11th house shifts your focus toward the collective. You are balancing the books of your social network, ensuring that the energy you pour into others is being returned in kind. Your intuition is the primary tool for measuring value today.
-- **Turning into:** A renewed sense of belonging within your community.
+- **On the road:** The Moon in your 11th house pulls your focus toward your networks. You are learning that your sanctuary is only as secure as the people you allow into it. 
+- **Turning into:** A more selective approach to community.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in Taurus (11th). Focus on the stability of your social/professional network.
+Moon in 11th house; Moon (ruler) in 11th house. Saturn in 10th house demands professional responsibility.
 </details>
 <p class="story-state"><strong>Story state:</strong> Auditing shared resources → Balancing sanctuary and service</p>

@@ -5,14 +5,14 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2026-12-20
+date: 2026-12-21
 og_image: /assets/og-virgo.png
 ---
 
 - **Started as:** Integrating systems.
-- **On the road:** Mars in your 1st house is pushing for action, but the square to Uranus warns against impulsive pivots. Venus in your 3rd house suggests that your communication is your best asset today—use it to negotiate the terms of your next big project.
-- **Turning into:** A more tactical approach to your daily workflow.
+- **On the road:** Mars in your 1st house is fueling your drive, but the square to Uranus suggests your methods are hitting a wall. Use this to refine your systems rather than abandoning them.
+- **Turning into:** A more resilient operational flow.
 <details class="profi"><summary>Profi (tap)</summary>
-Mars in Virgo (1st) square Uranus in Gemini (10th). Venus in Scorpio (3rd) sextile Mars. Use diplomacy to handle the technical hurdles.
+Mars (ruler) in 1st house; Mercury in 4th house. Mars square Uranus (5.32°) indicates a need to pivot.
 </details>
 <p class="story-state"><strong>Story state:</strong> Integrating systems → Fortifying the domestic base</p>

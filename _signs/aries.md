@@ -5,14 +5,14 @@ glyph: "♈"
 element: fire
 order: 1
 mask: "the racer"
-date: 2026-12-20
+date: 2026-12-21
 og_image: /assets/og-aries.png
 ---
 
 - **Started as:** Refining the route.
-- **On the road:** With your ruler, Mars, in your 6th house, the sprint is now a matter of daily maintenance. A square between Mars and Uranus suggests that your inner fire is hitting a technical glitch; don’t force the engine. Use the sextile between Uranus and Neptune to smooth out the friction.
-- **Turning into:** A shift toward more sustainable, long-term efficiency.
+- **On the road:** With Saturn and Neptune in your first house, you are feeling the friction between your speed and the world’s resistance. Use the Uranus-Neptune sextile to find a new rhythm that doesn't sacrifice your integrity.
+- **Turning into:** A more measured approach to your own momentum.
 <details class="profi"><summary>Profi (tap)</summary>
-Mars in Virgo (6th) square Uranus in Gemini (3rd). Uranus sextile Neptune in Aries (1st). Focus on refining the day-to-day mechanics.
+Saturn and Neptune in 1st house; Mars (ruler) in 6th house. Uranus-Neptune sextile (1.03°) suggests innovative self-correction.
 </details>
 <p class="story-state"><strong>Story state:</strong> Refining the route → Committing to the sprint</p>
