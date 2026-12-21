@@ -5,14 +5,14 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-12-21
+date: 2026-12-22
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** Exploring the horizon.
-- **On the road:** The Sun in your 1st house is trine Jupiter, giving you an expansive outlook, but the square to Neptune warns of a mirage. Ensure your path is based on firm ground, not just enthusiasm.
-- **Turning into:** A more pragmatic adventurer.
+- **Started as:** Shining with deliberate intent.
+- **On the road:** The Sun and Mercury in your first house provide a massive boost of energy, but the square to Neptune warns of potential illusions. You are the spark, but you need the Moon in your seventh house to provide the feedback loop that keeps your fire from burning out of control.
+- **Turning into:** A grounding of your identity as the Sun moves into your second house.
 <details class="profi"><summary>Profi (tap)</summary>
-Sun (ruler) in 1st house; Jupiter (R) in 9th house. Sun trine Jupiter (2.2°) is high energy; Sun square Neptune (2.51°) cautions against delusion.
+Sun (29° Sagittarius) and Mercury (23° Sagittarius) in the 1st house. Sun square Neptune (1° Aries).
 </details>
-<p class="story-state"><strong>Story state:</strong> Exploring the horizon → Grounding the vision</p>
+<p class="story-state"><strong>Story state:</strong> Shining with deliberate intent → Calibrating the spark</p>

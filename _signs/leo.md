@@ -5,14 +5,14 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-21
+date: 2026-12-22
 og_image: /assets/og-leo.png
 ---
 
-- **Started as:** Expanding through flexibility.
-- **On the road:** The Sun trine Jupiter in your 1st house gives you a massive boost of confidence. However, keep an eye on the square to Neptune; don't let your "big vision" ignore the messy, small details.
-- **Turning into:** A more grounded form of leadership.
+- **Started as:** Sorting noise.
+- **On the road:** With Jupiter retrograde in your first house and the Moon in your eleventh, your social network is buzzing with feedback. Mercury trine Jupiter encourages you to refine your long-term vision. You are being asked to lead not by shouting, but by articulating the vision with newfound clarity.
+- **Turning into:** A shift toward quiet reflection as the Sun prepares to move into your sixth house.
 <details class="profi"><summary>Profi (tap)</summary>
-Sun (ruler) in 5th house; Jupiter (R) in 1st house. Sun trine Jupiter (2.2°) is expansive; Sun square Neptune (2.51°) tests clarity.
+Jupiter (26° Leo R) in the 1st house. Mercury (23° Sagittarius) trine Jupiter. 
 </details>
-<p class="story-state"><strong>Story state:</strong> Expanding through flexibility → Shining with deliberate intent</p>
+<p class="story-state"><strong>Story state:</strong> Sorting noise → Aligning the collective vision</p>
