@@ -5,14 +5,14 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-22
+date: 2026-12-23
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Fortifying the domestic base.
-- **On the road:** The Moon in your fifth house brings a burst of creative, high-speed energy to your projects. With Saturn in your third house, you are finding ways to communicate your inventions with more structure. You are bridging the gap between wild idea and practical implementation.
-- **Turning into:** A focus on the nuts-and-bolts of your workflow.
+- **Started as:** Connecting the nodes.
+- **On the road:** The Full Moon in your 5th house brings your creative ideas into the light. It’s not enough to have the invention; you must now prove it works in the real world. Your ruler Saturn in the 3rd house demands clear, concise communication.
+- **Turning into:** A focus on the practical application of your genius.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon (0° Gemini) in the 5th house. Saturn (7° Aries) in the 3rd house.
+Moon (5th) trine Saturn (3rd). Focus on the bridge between creative spark and structured delivery.
 </details>
-<p class="story-state"><strong>Story state:</strong> Fortifying the domestic base → Creative implementation</p>
+<p class="story-state"><strong>Story state:</strong> Connecting the nodes → Testing creative viability</p>

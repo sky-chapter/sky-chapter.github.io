@@ -5,14 +5,14 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-12-22
+date: 2026-12-23
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** Shining with deliberate intent.
-- **On the road:** The Sun and Mercury in your first house provide a massive boost of energy, but the square to Neptune warns of potential illusions. You are the spark, but you need the Moon in your seventh house to provide the feedback loop that keeps your fire from burning out of control.
-- **Turning into:** A grounding of your identity as the Sun moves into your second house.
+- **Started as:** Expanding the horizon.
+- **On the road:** As the Sun prepares to leave your sign, your ruler Jupiter trines Mercury. This is the moment to capture the lessons of your recent journey. Don't just keep moving—write down the map so you don't lose the route.
+- **Turning into:** A pivot toward securing what you’ve discovered.
 <details class="profi"><summary>Profi (tap)</summary>
-Sun (29° Sagittarius) and Mercury (23° Sagittarius) in the 1st house. Sun square Neptune (1° Aries).
+Mercury (1st) trine Jupiter (9th). Sun (2nd) conjunction Mercury. Focus on translating experience into assets.
 </details>
-<p class="story-state"><strong>Story state:</strong> Shining with deliberate intent → Calibrating the spark</p>
+<p class="story-state"><strong>Story state:</strong> Expanding the horizon → Documenting the journey</p>

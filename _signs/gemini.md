@@ -5,14 +5,14 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2026-12-22
+date: 2026-12-23
 og_image: /assets/og-gemini.png
 ---
 
 - **Started as:** Weaving trust.
-- **On the road:** The Moon in your sign, conjunct Uranus, makes you a lightning rod for new ideas. However, the square to Jupiter in your third house warns against over-promising. You are the nexus of the current project, but you must filter the signal from the noise to keep the team aligned.
-- **Turning into:** A need for grounded dialogue as the Moon moves into your second house.
+- **On the road:** The Full Moon is in your sign, acting as a spotlight on your personal narrative. You’ve been running fast, but the square between your ruler Mercury and Neptune suggests your signal might be getting distorted. Pause to clarify your intent before the next broadcast.
+- **Turning into:** A realization that silence can be as powerful as communication.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon (0° Gemini) in the 1st house, conjunct Uranus (2° Gemini R). Square Jupiter (26° Leo R).
+Moon in Gemini (1st) conjunct Uranus (1st). Mercury (7th) square Neptune (10th). High-frequency energy requiring focused grounding.
 </details>
-<p class="story-state"><strong>Story state:</strong> Weaving trust → Filtering the signal</p>
+<p class="story-state"><strong>Story state:</strong> Weaving trust → Filtering personal noise</p>

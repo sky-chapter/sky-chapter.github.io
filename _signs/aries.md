@@ -5,14 +5,14 @@ glyph: "♈"
 element: fire
 order: 1
 mask: "the racer"
-date: 2026-12-22
+date: 2026-12-23
 og_image: /assets/og-aries.png
 ---
 
 - **Started as:** Refining the route.
-- **On the road:** With Saturn and Neptune in your first house, your personal brand is undergoing a major structural audit. The Moon’s move into Gemini activates your third house of communication, turning your internal monologue into a high-speed broadcast. You are finding that the fastest way to the finish line is through clearer instructions to your team.
-- **Turning into:** A shift toward consolidating your gains as the Sun prepares to exit your ninth house.
+- **On the road:** With your ruler Mars in your 6th house, the urge to optimize your daily routine is intense. The Sun’s ingress into your 10th house squares Neptune, suggesting that while you want to charge ahead, your professional trajectory requires a reality check. Don't mistake a vision for a finished product.
+- **Turning into:** A slower, more deliberate approach to your career goals.
 <details class="profi"><summary>Profi (tap)</summary>
-Saturn (7° Aries) and Neptune (1° Aries) reside in the 1st house. Moon (0° Gemini) in the 3rd house sextiles Neptune. 
+Mars in Virgo (6th) square Uranus (3rd). Sun (10th) square Neptune (1st). Focus on the friction between daily habits and long-term professional identity.
 </details>
-<p class="story-state"><strong>Story state:</strong> Refining the route → Accelerating via communication</p>
+<p class="story-state"><strong>Story state:</strong> Refining the route → Integrating practical constraints</p>

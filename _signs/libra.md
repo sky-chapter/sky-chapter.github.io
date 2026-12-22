@@ -5,14 +5,14 @@ glyph: "♎"
 element: air
 order: 7
 mask: "the negotiator"
-date: 2026-12-22
+date: 2026-12-23
 og_image: /assets/og-libra.png
 ---
 
-- **Started as:** Balancing sanctuary and service.
-- **On the road:** With the Moon in your ninth house, your perspective is expanding rapidly. You are seeing the "big picture" of your recent negotiations. Venus, your ruler, in your second house, reminds you that your value is not just in what you do, but in what you represent.
-- **Turning into:** A shift toward professional visibility as the Moon hits your tenth house.
+- **Started as:** Balancing the scales.
+- **On the road:** The Sun moves into your 4th house, turning your attention to the foundation of your home or private life. The Full Moon in your 9th house challenges you to align your daily negotiations with your long-term philosophy.
+- **Turning into:** A move toward domestic and structural harmony.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus (13° Scorpio) in the 2nd house. Moon (0° Gemini) in the 9th.
+Sun (4th) square Neptune (7th). Focus on the intersection of private foundations and shared beliefs.
 </details>
-<p class="story-state"><strong>Story state:</strong> Balancing sanctuary and service → Expanding the professional scope</p>
+<p class="story-state"><strong>Story state:</strong> Balancing the scales → Anchoring personal philosophy</p>

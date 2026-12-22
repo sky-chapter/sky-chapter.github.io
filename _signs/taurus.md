@@ -5,14 +5,14 @@ glyph: "♉"
 element: earth
 order: 2
 mask: "the gardener"
-date: 2026-12-22
+date: 2026-12-23
 og_image: /assets/og-taurus.png
 ---
 
 - **Started as:** Committing to the sprint.
-- **On the road:** The Moon in your second house of resources demands you look at the "cost" of your current speed. With Venus in your seventh house, your partnerships are the primary engine of your growth. You are realizing that some assets are better spent on infrastructure than on immediate expansion.
-- **Turning into:** A focus on fiscal sustainability as the Moon moves toward your third house.
+- **On the road:** The Full Moon in your 2nd house highlights the tangible results of your recent efforts. You are auditing your resources; if the math doesn't add up, the Gemini Moon suggests it’s time to talk about it rather than just digging in your heels.
+- **Turning into:** A shift toward financial and emotional consolidation.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon (0° Gemini) in the 2nd house. Venus (13° Scorpio) in the 7th house.
+Moon in Gemini (2nd). Venus in Scorpio (7th) remains the anchor. Focus on the balance between personal value and shared expectations.
 </details>
-<p class="story-state"><strong>Story state:</strong> Committing to the sprint → Balancing resource allocation</p>
+<p class="story-state"><strong>Story state:</strong> Committing to the sprint → Auditing resource sustainability</p>

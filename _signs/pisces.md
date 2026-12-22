@@ -5,14 +5,14 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-22
+date: 2026-12-23
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Refining the route.
-- **On the road:** The Moon in your fourth house, sextile Neptune in your first, allows you to dream with clarity. You are sensing the structural shifts before they happen. You are the emotional anchor for the day’s high-speed activity, ensuring that the "fast" doesn't become "frantic."
-- **Turning into:** A creative expansion as the Moon moves into your fifth house.
+- **Started as:** Weaving the vision.
+- **On the road:** The Sun squares your ruler, Neptune, today. It’s a wake-up call. The dream is beautiful, but the structure is currently abstract. Use the Full Moon in your 4th house to ground your vision in the soil of your daily life.
+- **Turning into:** A shift from imagination to material manifestation.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon (0° Gemini) in the 4th house, sextile Neptune (1° Aries) in the 1st house.
+Sun (11th) square Neptune (1st). Moon (4th) demands a return to basics and domestic stability.
 </details>
-<p class="story-state"><strong>Story state:</strong> Refining the route → Anchoring the vision</p>
+<p class="story-state"><strong>Story state:</strong> Weaving the vision → Grounding the dream</p>
