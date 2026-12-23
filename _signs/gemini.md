@@ -5,14 +5,16 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2026-12-23
+date: 2026-12-24
 og_image: /assets/og-gemini.png
 ---
 
-- **Started as:** Weaving trust.
-- **On the road:** The Full Moon is in your sign, acting as a spotlight on your personal narrative. You’ve been running fast, but the square between your ruler Mercury and Neptune suggests your signal might be getting distorted. Pause to clarify your intent before the next broadcast.
-- **Turning into:** A realization that silence can be as powerful as communication.
+- **Started as:** Weaving trust and filtering personal noise.
+- **On the road:** Mercury, your signal-runner ruler, sits in adventurous Sagittarius in your 7th house, forming a brilliant, harmonious trine to Jupiter in your 3rd house (0.41°). You have plenty of big ideas and enthusiastic dialogue ready to deploy. Yet, the full Moon activates your 2nd house of assets and self-worth, pushing you to evaluate whether your current commitments match your actual value. Avoid getting caught in rapid-fire debates; let the trine to Jupiter expand your wisdom rather than your inbox.
+- **Turning into:** A shift from frantic messaging to meaningful, value-aligned dialogue.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in Gemini (1st) conjunct Uranus (1st). Mercury (7th) square Neptune (10th). High-frequency energy requiring focused grounding.
+
+Mercury in Sagittarius (7th) trines Jupiter in Leo (3rd, orb 0.41°). Uranus retrograde in your 1st house sparks sudden internal realizations, while the Moon in Cancer highlights material and emotional security in the 2nd.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Weaving trust → Filtering personal noise</p>
+<p class="story-state"><strong>Story state:</strong> Filtering personal noise → Aligning dialogue with core values</p>
