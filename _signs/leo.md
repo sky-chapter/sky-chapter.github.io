@@ -5,16 +5,14 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-24
+date: 2026-12-25
 og_image: /assets/og-leo.png
 ---
 
-- **Started as:** Sorting noise and aligning collective infrastructure.
-- **On the road:** With Jupiter retrograde anchoring your 1st house and forming a sweet trine to Mercury in your 5th house, your creative core is buzzing with retrospective insights. However, the Cancer full Moon drops quietly into your 12th house, pulling you away from the crowd and demanding quiet reflection. The bright stage can wait. Use today to process behind the scenes, letting your intuition catch up with your public performance.
-- **Turning into:** A renewed sense of private peace before stepping back into the spotlight.
+- **Started as:** Aligning collective infrastructure for the team.
+- **On the road:** With the Moon in your 12th house, the spotlight is dimming for a reason. You are in a period of creative recovery. The square between your ruler, the Sun, and Neptune suggests you may be feeling the weight of expectations; use this time to retreat and recalibrate your internal compass.
+- **Turning into:** Preparing to step back into the light with a clearer, more authentic vision.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Jupiter retrograde in Leo (1st) trines Mercury in Sagittarius (5th, orb 0.41°). Sun in Capricorn occupies the 6th house of work and health, balancing the introspective 12th-house pull of the Cancer Moon.
-
+Sun in 6th house (Capricorn) square Neptune in 9th. Moon in 12th (Cancer).
 </details>
 <p class="story-state"><strong>Story state:</strong> Aligning collective infrastructure → Turning inward for creative recovery</p>

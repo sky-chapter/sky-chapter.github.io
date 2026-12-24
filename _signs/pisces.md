@@ -5,16 +5,14 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-24
+date: 2026-12-25
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Weaving imaginative threads into solid daily habits.
-- **On the road:** Your modern ruler, Neptune, sits tightly squared by the Capricorn Sun and the Cancer Moon (0.35° with the Moon), creating an intensely vivid, emotionally charged atmosphere. The full Moon blazes in your 5th house of romance, joy, and creative self-expression, inviting you to let your heart speak without filters. While Neptune can tempt you to blur boundaries or retreat into fantasy, the cosmic pressure today insists that you express your dreams in living color. Create art, love fiercely, and let yourself be seen.
-- **Turning into:** A grounded translation of your most magical impulses into real-world joy.
+- **Started as:** Bringing a nebulous dream into focus.
+- **On the road:** The Moon in your 5th house is lighting up your creative sector. You are feeling the urge to express what you’ve been feeling internally. With Neptune in your 1st house, your intuition is sharp—trust the gut feeling, even if the logic isn't fully laid out yet.
+- **Turning into:** Shifting from internal dreaming to external manifestation.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Neptune in Aries (2nd) squares both the Cancer Moon (5th) and the Capricorn Sun (11th). Saturn in the 2nd house helps anchor these transcendental waves into concrete, tangible worth.
-
+Moon in 5th house (Cancer). Neptune in 1st house (Aries) square Sun.
 </details>
-<p class="story-state"><strong>Story state:</strong> Weaving imaginative threads → Embodying creative joy under high-contrast illumination</p>
+<p class="story-state"><strong>Story state:</strong> Bringing a dream into focus → Manifesting creative intention</p>

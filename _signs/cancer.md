@@ -5,16 +5,14 @@ glyph: "♋"
 element: water
 order: 4
 mask: "the keeper of the hearth"
-date: 2026-12-24
+date: 2026-12-25
 og_image: /assets/og-cancer.png
 ---
 
-- **Started as:** Cultivating relational roots and setting introspective boundaries.
-- **On the road:** This is your moment in the cosmic spotlight. The full Moon sits directly in your 1st house, throwing an intense, undeniable beam across your emotional landscape as it opposes the Capricorn Sun in your 7th. You cannot hide your feelings today—nor should you. A very tight square to Neptune (0.35°) warns against old emotional traps or martyrdom; honor your sensitivity without letting it drown your boundaries. You are learning that holding space for others requires you to first protect your own sanctuary.
-- **Turning into:** A profound release of outdated emotional weight.
+- **Started as:** Introspective boundary setting during the climb.
+- **On the road:** This is your moment. The Full Moon in your 1st house is the pinnacle of the month’s energy. Trining Venus in your 5th, the sky asks you to honor your creative joy. You are the mirror today; whatever you project into your environment will be reflected back with amplified intensity.
+- **Turning into:** Moving from self-protection to self-expression.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Moon in Cancer (1st) opposes Sun in Capricorn (7th) and squares Neptune in Aries (10th, orb 0.35°). Moon also gently sextiles Jupiter in the 2nd, offering steadying background support.
-
+Moon in 1st house (Cancer) trine Venus in 5th (Scorpio). Sun in 7th (Capricorn).
 </details>
 <p class="story-state"><strong>Story state:</strong> Introspective boundary setting → Full-spectrum emotional illumination</p>

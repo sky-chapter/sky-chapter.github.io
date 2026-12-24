@@ -5,16 +5,14 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2026-12-24
+date: 2026-12-25
 og_image: /assets/og-gemini.png
 ---
 
-- **Started as:** Weaving trust and filtering personal noise.
-- **On the road:** Mercury, your signal-runner ruler, sits in adventurous Sagittarius in your 7th house, forming a brilliant, harmonious trine to Jupiter in your 3rd house (0.41°). You have plenty of big ideas and enthusiastic dialogue ready to deploy. Yet, the full Moon activates your 2nd house of assets and self-worth, pushing you to evaluate whether your current commitments match your actual value. Avoid getting caught in rapid-fire debates; let the trine to Jupiter expand your wisdom rather than your inbox.
-- **Turning into:** A shift from frantic messaging to meaningful, value-aligned dialogue.
+- **Started as:** Filtering personal noise to protect your peace.
+- **On the road:** Mercury, your ruler, is in a tight conjunction with the Sun in your 8th house. You are digging deep, processing the "why" behind your recent choices. A square from Jupiter reminds you that while your ideas are expansive, they must be anchored in the reality of your current commitments.
+- **Turning into:** Translating deep, internal insights into a new, coherent strategy.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Mercury in Sagittarius (7th) trines Jupiter in Leo (3rd, orb 0.41°). Uranus retrograde in your 1st house sparks sudden internal realizations, while the Moon in Cancer highlights material and emotional security in the 2nd.
-
+Mercury in 8th house (Sagittarius) conjunction Sun, square Neptune. Jupiter in 3rd (Leo).
 </details>
 <p class="story-state"><strong>Story state:</strong> Filtering personal noise → Aligning dialogue with core values</p>

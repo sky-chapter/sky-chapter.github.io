@@ -5,16 +5,14 @@ glyph: "♈"
 element: fire
 order: 1
 mask: "the racer"
-date: 2026-12-24
+date: 2026-12-25
 og_image: /assets/og-aries.png
 ---
 
-- **Started as:** Refining the route and testing structural limits.
-- **On the road:** With your ruler Mars sitting in practical Virgo in your 6th house, you want to fix every loose screw at once. However, the Sun in your 10th house faces off against the Cancer Moon in your 4th, dragging your attention away from the professional track and back to your private foundations. Because the Sun also hits a tight square to Neptune in your 1st house (0.53°), your usual heroic certainty might feel foggy. You are being asked to slow down and check if your personal ambitions are bulldozing your emotional well-being.
-- **Turning into:** A clearer understanding of how to balance outward drive with inward recovery.
+- **Started as:** Refining the route for long-term endurance.
+- **On the road:** With your ruler, Mars, in Virgo, you are hyper-focused on the mechanics of your daily routine. However, the Full Moon in your 4th house demands you pause the race to address the foundation of your home life. The Sun’s square to Neptune reminds you that your ambition is currently colored by a need for spiritual or emotional closure.
+- **Turning into:** Shifting from the sprint to the long-term maintenance of your inner peace.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Sun in Capricorn (10th) opposes Cancer Moon (4th). Sun squares Neptune (1st, orb 0.53°). Ruler Mars in Virgo (6th) grounds daily routines. Saturn and Neptune in 1st house check impulsive drives.
-
+Mars in 6th house (Virgo) trine Sun in 10th (Capricorn). Moon in 4th (Cancer). Saturn and Neptune in 1st house.
 </details>
 <p class="story-state"><strong>Story state:</strong> Refining the route → Confronting the emotional cost of the climb</p>

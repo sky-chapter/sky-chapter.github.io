@@ -5,16 +5,14 @@ glyph: "♑"
 element: earth
 order: 10
 mask: "the builder"
-date: 2026-12-24
+date: 2026-12-25
 og_image: /assets/og-capricorn.png
 ---
 
-- **Started as:** Laying down unshakeable foundations for the winter cycle.
-- **On the road:** The Sun sits securely in your 1st house, marking the true heart of your solar season. Yet today's full Moon directly opposes you from your 7th house of partnerships, putting your close relationships under a high-definition lens. Furthermore, the Sun squares Neptune (0.53°), reminding you that even the most meticulous master builder cannot control every variable or rescue everyone from their own fog. Focus on being present and honest with your partners rather than retreating into stoic isolation.
-- **Turning into:** A more vulnerable, authentic approach to leadership and partnership.
+- **Started as:** Establishing the foundation for a new cycle.
+- **On the road:** The Sun in your 1st house is being tested by the Full Moon in your 7th. Your personal goals are currently in a dance with the needs of those closest to you. The square to Neptune suggests a need for transparency—don't hide the effort, share the burden.
+- **Turning into:** Moving from individual labor to collaborative partnership.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Sun in Capricorn (1st) opposes Cancer Moon (7th) and squares Neptune in Aries (4th, orb 0.53°). Saturn in Aries (4th) roots your domestic base while testing old structural habits.
-
+Sun in 1st house (Capricorn) square Neptune in 4th. Moon in 7th (Cancer).
 </details>
-<p class="story-state"><strong>Story state:</strong> Laying down unshakeable foundations → Navigating relational transparency under the spotlight</p>
+<p class="story-state"><strong>Story state:</strong> Establishing the foundation → Integrating partnership into the build</p>
