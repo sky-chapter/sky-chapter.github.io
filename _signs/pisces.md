@@ -5,14 +5,14 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-25
+date: 2026-12-26
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Bringing a nebulous dream into focus.
-- **On the road:** The Moon in your 5th house is lighting up your creative sector. You are feeling the urge to express what you’ve been feeling internally. With Neptune in your 1st house, your intuition is sharp—trust the gut feeling, even if the logic isn't fully laid out yet.
-- **Turning into:** Shifting from internal dreaming to external manifestation.
+- **Started as:** Weaving the vision.
+- **On the road:** The Moon in your 6th house trining your ruler, Neptune, in your 1st house, is a gift of grounded intuition. The "dreamer" is now the "practitioner," using the vision of yesterday to organize the specific, daily tasks that will turn the dream into reality.
+- **Turning into:** A sustained focus on daily, incremental progress.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in 5th house (Cancer). Neptune in 1st house (Aries) square Sun.
+Neptune in the 1st house trines the Moon in the 6th, bridging the gap between your spiritual identity and your physical daily routine.
 </details>
-<p class="story-state"><strong>Story state:</strong> Bringing a dream into focus → Manifesting creative intention</p>
+<p class="story-state"><strong>Story state:</strong> Weaving the vision → Manifesting dreams through daily discipline</p>

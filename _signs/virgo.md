@@ -5,14 +5,14 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2026-12-25
+date: 2026-12-26
 og_image: /assets/og-virgo.png
 ---
 
 - **Started as:** Implementing professional safeguards.
-- **On the road:** Mars in your 1st house is driving you forward, but the Sun’s trine to your ruler, Mercury, suggests that your professional drive needs to be balanced with the social dynamics of your peer group. You are the architect of your own schedule; ensure it leaves room for human error.
-- **Turning into:** Shifting from rigid control to a more adaptive, flowing methodology.
+- **On the road:** Mars in your 1st house makes you the archivist who is currently reorganizing the files while the building is still under construction. You are seeing the necessity of the "mess" and learning to trust that your systems are robust enough to handle the current unpredictability.
+- **Turning into:** A more flexible approach to your own rigid standards.
 <details class="profi"><summary>Profi (tap)</summary>
-Mars in 1st house (Virgo) trine Sun in 5th (Capricorn). Mercury in 4th (Sagittarius).
+Mars in the 1st house trines the Sun in the 5th, emphasizing the need to channel your drive into creative, structured outlets.
 </details>
-<p class="story-state"><strong>Story state:</strong> Implementing professional safeguards → Balancing personal drive with group dynamics</p>
+<p class="story-state"><strong>Story state:</strong> Implementing professional safeguards → Refining systems for personal resilience</p>

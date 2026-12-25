@@ -5,14 +5,14 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2026-12-25
+date: 2026-12-26
 og_image: /assets/og-gemini.png
 ---
 
-- **Started as:** Filtering personal noise to protect your peace.
-- **On the road:** Mercury, your ruler, is in a tight conjunction with the Sun in your 8th house. You are digging deep, processing the "why" behind your recent choices. A square from Jupiter reminds you that while your ideas are expansive, they must be anchored in the reality of your current commitments.
-- **Turning into:** Translating deep, internal insights into a new, coherent strategy.
+- **Started as:** Filtering personal noise.
+- **On the road:** With Uranus in your 1st house sextiling the Moon, the "signal-runner" is catching a transmission from the collective. You are realizing that the noise you were filtering wasn't just distraction—it was a warning about a structural weakness in your private life.
+- **Turning into:** A pivot toward stabilizing your inner, private world.
 <details class="profi"><summary>Profi (tap)</summary>
-Mercury in 8th house (Sagittarius) conjunction Sun, square Neptune. Jupiter in 3rd (Leo).
+Mercury (ruler) is in the 8th house, square to Neptune in the 11th. You are auditing shared resources and the hidden costs of your social obligations.
 </details>
-<p class="story-state"><strong>Story state:</strong> Filtering personal noise → Aligning dialogue with core values</p>
+<p class="story-state"><strong>Story state:</strong> Filtering personal noise → Identifying structural vulnerabilities</p>

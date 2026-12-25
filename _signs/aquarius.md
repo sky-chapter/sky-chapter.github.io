@@ -5,14 +5,14 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-25
+date: 2026-12-26
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Refining the prototype of your latest idea.
-- **On the road:** With the Moon in your 6th house, your daily habits are the focus. You are realizing that the "invention" isn't the object itself, but the way you organize your life to sustain it. A quiet day of maintenance will pay dividends later.
-- **Turning into:** Moving from trial-and-error to systemic optimization.
+- **Started as:** Prototyping new systems.
+- **On the road:** The "inventor" is looking at the 12th house, where the Sun and Mercury are highlighting the invisible blueprints of your life. You are prototyping a system for your internal world, realizing that your mental environment needs as much maintenance as your external projects.
+- **Turning into:** A move toward psychological system-optimization.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in 6th house (Cancer). Saturn in 3rd (Aries) sextile Uranus.
+Sun/Mercury in the 12th house square Neptune in the 3rd, indicating a need to clarify your internal thought processes before speaking them aloud.
 </details>
-<p class="story-state"><strong>Story state:</strong> Refining the prototype → Optimizing the system of daily life</p>
+<p class="story-state"><strong>Story state:</strong> Prototyping new systems → Optimizing internal mental architecture</p>

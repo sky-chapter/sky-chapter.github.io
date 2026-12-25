@@ -5,14 +5,14 @@ glyph: "♋"
 element: water
 order: 4
 mask: "the keeper of the hearth"
-date: 2026-12-25
+date: 2026-12-26
 og_image: /assets/og-cancer.png
 ---
 
-- **Started as:** Introspective boundary setting during the climb.
-- **On the road:** This is your moment. The Full Moon in your 1st house is the pinnacle of the month’s energy. Trining Venus in your 5th, the sky asks you to honor your creative joy. You are the mirror today; whatever you project into your environment will be reflected back with amplified intensity.
-- **Turning into:** Moving from self-protection to self-expression.
+- **Started as:** Introspective boundary setting.
+- **On the road:** The Moon, your ruler, sits in your 2nd house of value, trining Neptune. You are finally placing a price tag on your peace of mind. You’ve spent long enough keeping the hearth warm for others; today, you are ensuring the fire doesn't consume your own wood supply.
+- **Turning into:** A more assertive stance on personal worth.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in 1st house (Cancer) trine Venus in 5th (Scorpio). Sun in 7th (Capricorn).
+Moon in Leo (2nd) provides a boost to self-esteem, while the Sun/Mercury in the 7th house highlight the need for clear communication in partnerships.
 </details>
-<p class="story-state"><strong>Story state:</strong> Introspective boundary setting → Full-spectrum emotional illumination</p>
+<p class="story-state"><strong>Story state:</strong> Introspective boundary setting → Establishing non-negotiable personal values</p>

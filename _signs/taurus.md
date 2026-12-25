@@ -5,14 +5,14 @@ glyph: "♉"
 element: earth
 order: 2
 mask: "the gardener"
-date: 2026-12-25
+date: 2026-12-26
 og_image: /assets/og-taurus.png
 ---
 
-- **Started as:** Auditing resource sustainability for the coming season.
-- **On the road:** The Moon in your 3rd house trines your ruler, Venus, in your 7th. This is a high-water mark for communication with partners. Your desire for stability is being met with a sudden, intuitive realization about who—and what—truly supports your growth.
-- **Turning into:** Moving from internal resource management to external relational alignment.
+- **Started as:** Auditing resource sustainability.
+- **On the road:** You are looking at your 9th house of expansion through the lens of the Sun and Mercury in Capricorn. The "gardener" realizes that some plots are too rocky to cultivate this season. You are pruning your philosophical commitments to make room for actual, tangible growth.
+- **Turning into:** A tightening of the fence around your intellectual territory.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus in 7th house (Scorpio) trine Moon in 3rd (Cancer). Sun in 9th (Capricorn).
+Sun/Mercury in the 9th house are grounding your long-term vision. The square to Neptune in the 12th suggests a need to resolve subconscious anxieties about your future path.
 </details>
-<p class="story-state"><strong>Story state:</strong> Auditing resource sustainability → Grounding relational conversations</p>
+<p class="story-state"><strong>Story state:</strong> Auditing resource sustainability → Pruning intellectual excess</p>
