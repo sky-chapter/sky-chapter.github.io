@@ -5,14 +5,16 @@ glyph: "♈"
 element: fire
 order: 1
 mask: "the racer"
-date: 2026-12-26
+date: 2026-12-27
 og_image: /assets/og-aries.png
 ---
 
 - **Started as:** Refining the route.
-- **On the road:** With your ruler, Mars, in your 6th house of daily mechanics, the "racer" is learning that speed without a map is just a blur. The Moon in your 5th house trining Neptune in your 1st creates a rare moment of clarity: you see exactly where your personal identity has been fueling someone else’s agenda.
-- **Turning into:** A shift toward defensive, strategic pacing.
+- **On the road:** With Saturn and Neptune anchoring your 1st house, your personal engine is running hot against structural boundaries. The Sun in your 10th house forms a tense square to Saturn in your sign, suggesting that your public ambitions or career milestones are demanding absolute accountability. You cannot bulldoze a wall today; you have to measure it. Mercury’s tight square to Neptune across your 10th and 1st houses blurs your professional communications, making it easy to misread an instruction or overpromise. Let Mars in your 6th house handle the daily logistics with precise, methodical adjustments rather than rushing the finish line.
+- **Turning into:** A quieter, more deliberate stride as the week winds down.
 <details class="profi"><summary>Profi (tap)</summary>
-Mars in Virgo (6th) is squaring the Sun/Mercury in Capricorn (10th) and trining Neptune (1st). The focus is on aligning your physical output with your long-term professional narrative.
+
+Sun and Mercury in 10th house; Saturn and Neptune in 1st house (Aries). Sun squares Saturn (2.93°) and Neptune (3.56°). Mercury squares Neptune (0.28°). Mars (ruler) in 6th house trines Sun.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Refining the route → Calibrating personal output to match long-term goals</p>
+<p class="story-state"><strong>Story state:</strong> Refining the route → Measuring the load-bearing capacity</p>

@@ -5,14 +5,16 @@ glyph: "♋"
 element: water
 order: 4
 mask: "the keeper of the hearth"
-date: 2026-12-26
+date: 2026-12-27
 og_image: /assets/og-cancer.png
 ---
 
-- **Started as:** Introspective boundary setting.
-- **On the road:** The Moon, your ruler, sits in your 2nd house of value, trining Neptune. You are finally placing a price tag on your peace of mind. You’ve spent long enough keeping the hearth warm for others; today, you are ensuring the fire doesn't consume your own wood supply.
-- **Turning into:** A more assertive stance on personal worth.
+- **Started as:** Pruning intellectual excess.
+- **On the road:** The Moon lights up your 2nd house of personal resources and self-worth, making you acutely sensitive to material and emotional security. As the Moon squares Venus in your 5th house, creative expenses or social obligations might pinch your comfort zone. Across the chart, the Sun and Mercury sit directly opposite your 1st house in your 7th house of partnerships. With Mercury squaring Neptune, a conversation with a partner or close associate might feel slippery or misunderstood. Stay anchored in your bodily rhythm rather than trying to resolve every nuance today.
+- **Turning into:** Steady consolidation of domestic peace.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in Leo (2nd) provides a boost to self-esteem, while the Sun/Mercury in the 7th house highlight the need for clear communication in partnerships.
+
+Moon in 2nd house squares Venus in 5th house (1.99°). Sun and Mercury in 7th house; Mercury squares Neptune in 10th house.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Introspective boundary setting → Establishing non-negotiable personal values</p>
+<p class="story-state"><strong>Story state:</strong> Pruning intellectual excess → Securing emotional turf</p>

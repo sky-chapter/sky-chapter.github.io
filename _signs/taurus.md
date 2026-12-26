@@ -5,14 +5,16 @@ glyph: "♉"
 element: earth
 order: 2
 mask: "the gardener"
-date: 2026-12-26
+date: 2026-12-27
 og_image: /assets/og-taurus.png
 ---
 
-- **Started as:** Auditing resource sustainability.
-- **On the road:** You are looking at your 9th house of expansion through the lens of the Sun and Mercury in Capricorn. The "gardener" realizes that some plots are too rocky to cultivate this season. You are pruning your philosophical commitments to make room for actual, tangible growth.
-- **Turning into:** A tightening of the fence around your intellectual territory.
+- **Started as:** Calibrating personal output to match long-term goals.
+- **On the road:** Your ruling planet, Venus, sits deep in your 7th house of partnerships while taking a direct hit from the Leo Moon (1.99°). Personal desires and relational expectations might pull in opposite directions today. Meanwhile, the Sun and Mercury tour your 9th house of expansion, prompting you to rethink your long-range philosophies. However, Mercury’s exact square to Neptune means a philosophical or travel-related detail could be shrouded in ambiguity. Do not sign off on grand contracts just yet; let the fog clear before you plant new seeds in foreign soil.
+- **Turning into:** Greater clarity around shared commitments.
 <details class="profi"><summary>Profi (tap)</summary>
-Sun/Mercury in the 9th house are grounding your long-term vision. The square to Neptune in the 12th suggests a need to resolve subconscious anxieties about your future path.
+
+Venus in 7th house, squared by Moon in 4th house (to 7th whole-sign axis). Sun and Mercury in 9th house. Mercury squares Neptune in 12th house.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Auditing resource sustainability → Pruning intellectual excess</p>
+<p class="story-state"><strong>Story state:</strong> Calibrating personal output → Clearing relational fog</p>

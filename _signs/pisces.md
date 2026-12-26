@@ -5,14 +5,16 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-26
+date: 2026-12-27
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Weaving the vision.
-- **On the road:** The Moon in your 6th house trining your ruler, Neptune, in your 1st house, is a gift of grounded intuition. The "dreamer" is now the "practitioner," using the vision of yesterday to organize the specific, daily tasks that will turn the dream into reality.
-- **Turning into:** A sustained focus on daily, incremental progress.
+- **Started as:** Translating emotional depth into actionable artistry.
+- **On the road:** Neptune, your modern ruler, anchors your 1st house while engaging in a precise, high-tension square with Mercury in your 11th house of community and long-term goals (0.28°). This aspect can make group dynamics feel muddy or misaligned; people may promise more than they can deliver. However, a harmonious sextile from Uranus in your 4th house offers unexpected, creative breakthroughs on the home front. Ground your empathy in physical boundaries today so you do not absorb everyone else's static.
+- **Turning into:** Clearer emotional filtering as the collective noise quiets down.
 <details class="profi"><summary>Profi (tap)</summary>
-Neptune in the 1st house trines the Moon in the 6th, bridging the gap between your spiritual identity and your physical daily routine.
+
+Neptune (ruler) in 1st house squares Mercury in 11th house (0.28°) and sextiles Uranus R in 4th house (0.79°). Sun and Mercury in 11th house. Moon in 6th house.
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Weaving the vision → Manifesting dreams through daily discipline</p>
+<p class="story-state"><strong>Story state:</strong> Translating emotional depth → Filtering collective static</p>

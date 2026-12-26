@@ -5,14 +5,16 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-26
+date: 2026-12-27
 og_image: /assets/og-leo.png
 ---
 
-- **Started as:** Aligning collective infrastructure.
-- **On the road:** With the Moon in your 1st house, you are the center of your own stage today. However, the trine to Neptune suggests that your performance is shifting from "showmanship" to "service." You’re realizing that the infrastructure you build for others must be sustainable for you, too.
-- **Turning into:** A move toward sustainable, self-honoring leadership.
+- **Started as:** Filtering personal noise.
+- **On the road:** You hold center stage as the Moon cruises through your 1st house, radiating warmth and magnetic presence. But the Leo Moon’s square to Venus in your 4th house reveals a tension between public expression and private comfort—perhaps home demands more attention than your social calendar allows. In your 6th house of work and daily habits, the Sun conjoins Mercury while squaring Saturn and Neptune. This configuration asks you to rein in theatrical output and focus on the unglamorous mechanics of your daily routine. A trine from Mars in your 2nd house gives you the stamina to back up your radiance with practical work.
+- **Turning into:** Grounding your personal spotlight into everyday routines.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in the 1st house trines Neptune in the 9th, while Jupiter (R) in the 1st squares Uranus in the 10th. You are balancing your personal expansion against external professional pressure.
+
+Moon in 1st house squares Venus in 4th house. Sun and Mercury in 6th house; Sun squares Saturn (2.93°) and Neptune. Mars in 2nd house trines Sun (3.93°).
+
 </details>
-<p class="story-state"><strong>Story state:</strong> Aligning collective infrastructure → Integrating self-care into professional leadership</p>
+<p class="story-state"><strong>Story state:</strong> Filtering personal noise → Structuring daily radiance</p>
