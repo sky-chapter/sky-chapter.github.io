@@ -1,5 +1,5 @@
 <section class="cn-pillar" aria-label="Chinese Sexagenary Layer and Birth-Year Lookup">
-  <p class="eyebrow">EASTERN 60-CYCLE &middot; LICHUN YEAR &amp; DAY PILLAR</p>
+  <p class="eyebrow">EASTERN 60-CYCLE &middot; LICHUN YEAR &amp; DAY PILLAR &middot; 2026-12-27 &middot; Kiribati UTC+14 edition</p>
   <div class="cn-grid">
     <div class="cn-card"><strong>Lichun Year (2026)</strong><span>Bing-Wu (Yang Fire Horse)</span></div>
     <div class="cn-card"><strong>60-Day Pillar</strong><span>Yi-Hai (Yin Wood Pig)</span></div>
@@ -40,9 +40,9 @@
       var idx = ((y - 4) % 60 + 60) % 60;
       var s = stems[idx % 10];
       var b = branches[idx % 12];
-      var rel = (s[2] === dayEl) ? "mirrors today's " + dayEl + " element"
-        : (feeds[s[2]] === dayEl || feeds[dayEl] === s[2]) ? "feeds into constructive flow with today's " + dayEl + " Day Pillar"
-        : "adds contrasting friction against today's " + dayEl + " Day Pillar";
+      var rel = (s[2] === dayEl) ? "mirrors this edition's " + dayEl + " element"
+        : (feeds[s[2]] === dayEl || feeds[dayEl] === s[2]) ? "feeds into constructive flow with this edition's " + dayEl + " Day Pillar"
+        : "adds contrasting friction against this edition's " + dayEl + " Day Pillar";
       out.textContent = y + ": " + s[0] + "-" + b[0] + " (" + s[1] + " " + s[2] + " " + b[1] + ") — " + rel + ". Born Jan 1–Feb 3 (before Lichun)? Subtract 1 year.";
     }
     inp.addEventListener("input", renderYear);
