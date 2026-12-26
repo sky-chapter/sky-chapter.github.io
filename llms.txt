@@ -1,9 +1,9 @@
 # Sky Chapter
 
-> The sky, one chapter a day — real planetary math (JPL/skyfield), plain-English ELI5, and a continuing story across the twelve signs. New chapter drops daily at 10:00 UTC.
+> The sky, one chapter a day — real planetary math (JPL/skyfield), plain-English ELI5, and a continuing story across the twelve signs. New chapter drops daily at 10:00 UTC (00:00 Pacific/Kiritimati, UTC+14 — tomorrow's calendar date in UTC/Europe/Americas).
 
 ## Core
-- [Today's chapter](https://skychapter.sok.lv/)
+- [Latest chapter (Kiribati UTC+14 edition)](https://skychapter.sok.lv/)
 - [Archive](https://skychapter.sok.lv/archive/)
 - [Methodology](https://skychapter.sok.lv/methodology/)
 

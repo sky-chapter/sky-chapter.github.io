@@ -1,12 +1,15 @@
 ---
 layout: default
-title: Today
+title: Latest Edition
 ---
 {% assign eps = site.daily | sort: "date" %}
 {% assign ep = eps.last %}
+{% assign prev_idx = eps.size | minus: 2 %}
+{% if prev_idx >= 0 %}{% assign prev_ep = eps[prev_idx] %}{% endif %}
 <section class="board">
-  <p class="eyebrow">SKY CHAPTER · {{ ep.date | date: "%B %-d, %Y" }} · snapshot 00:00 UTC</p>
+  <p class="eyebrow">SKY CHAPTER &middot; LATEST EDITION &middot; {{ ep.date | date: "%B %-d, %Y" }} (Kiribati UTC+14) &middot; ephemeris 00:00 UTC</p>
   <h1>{{ ep.title }}</h1>
+  <p class="meta">Opens daily at 00:00 Pacific/Kiritimati (10:00 UTC prior day &mdash; tomorrow&rsquo;s calendar date in UTC/Europe/Americas).{% if prev_ep %} <a href="{{ prev_ep.url | relative_url }}">Previous calendar edition ({{ prev_ep.date | date: "%B %-d, %Y" }}) &rarr;</a>{% endif %}</p>
   <p class="sky-strip"><span class="moon-ico">☾</span> {{ ep.cold_open }}</p>
   {% if ep.moon %}<p class="moon-chip"><span class="m-emoji">{{ ep.moon }}</span></p>{% endif %}
   <figure class="wheel"><img src="{{ ep.date | date: '%Y-%m-%d' | prepend: '/assets/wheel-' | append: '.svg' | relative_url }}" alt="Sky map for {{ ep.date | date: '%B %-d, %Y' }}"><figcaption>The real sky at {{ ep.date | date: '%B %-d, %Y' }} 00:00 UTC — coloured dots are the planets, thin lines are close aspects (≤5°), glyphs mark the tropical signs.</figcaption></figure>
@@ -18,7 +21,7 @@ title: Today
 {% include chinese-pillar.html %}
 
 <section class="sign-grid">
-  <h2>What changed — the twelve today</h2>
+  <h2>What changed &mdash; the twelve signs ({{ ep.date | date: "%B %-d, %Y" }} edition)</h2>
   <ul>
     {% assign sg = site.signs | sort: "order" %}
     {% for s in sg %}
@@ -28,8 +31,8 @@ title: Today
 </section>
 
 <section class="hook">
-  <h2>Tomorrow</h2>
+  <h2>Next chapter</h2>
   <p>{{ ep.hook }}</p>
-  <p class="ritual">Tonight check-in · {{ ep.tonight }}</p>
+  <p class="ritual">Edition check-in · {{ ep.tonight }}</p>
 </section>
 {% include kraser-videos.html %}

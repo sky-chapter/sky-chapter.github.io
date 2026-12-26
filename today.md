@@ -9,7 +9,7 @@ permalink: /today/
   <meta name="robots" content="noindex">
   <link rel="canonical" href="/">
   <meta http-equiv="refresh" content="0; url=/">
-  <title>Sky Chapter — today's chapter</title>
+  <title>Sky Chapter — latest edition (Kiribati UTC+14)</title>
 </head>
-<body><p>Today's chapter lives at <a href="/">skychapter.sok.lv</a>.</p></body>
+<body><p>The latest Sky Chapter edition (Kiribati UTC+14, opening 10:00 UTC prior day) lives at <a href="/">skychapter.sok.lv</a>.</p></body>
 </html>
