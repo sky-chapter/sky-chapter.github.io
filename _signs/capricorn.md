@@ -5,16 +5,16 @@ glyph: "♑"
 element: earth
 order: 10
 mask: "the builder"
-date: 2026-12-27
+date: 2026-12-28
 og_image: /assets/og-capricorn.png
 ---
 
-- **Started as:** Implementing professional safeguards.
-- **On the road:** You are the focal point of the sky today. The Sun and Mercury form a powerful conjunction in your 1st house, sharpening your intellect and executive presence. Yet Saturn, your traditional ruler, sits in Aries squaring your Sun (2.93°), erecting necessary boundary markers that remind you: nothing worthwhile is built overnight. Mercury's tight square to Neptune (0.28°) means you must guard against fuzzy communication or overly optimistic timelines in your projects. Use the Sun-Mars trine to channel physical discipline into your daily systems.
-- **Turning into:** Solidified structural discipline ready for tomorrow's tests.
+- **Started as:** Laying down heavy stones on a shifting grade.
+- **On the road:** This is your moment. The Sun and Mercury both reside firmly in your 1st house, placing you directly in the architectural spotlight. However, the Sun's tight square to Saturn in Aries (4th house) and Neptune brings a reality check: your personal ambitions must account for foundational, emotional costs at home. You can engineer the tower, but make sure the base doesn't crack.
+- **Turning into:** Balancing relentless career drive with domestic and emotional honesty.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Sun and Mercury in 1st house (conjunction at 3.28°). Saturn (ruler) in 4th house squares Sun (2.93°). Mercury squares Neptune in 4th house (0.28°). Sun trines Mars in 9th house.
+Sun conjunct Mercury in Capricorn (1st house); Sun squares Saturn in Aries (4th house, orb 1.94°), creating creative tension between public goals and private foundations.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Implementing professional safeguards → Hardening structural blueprints</p>
+<p class="story-state"><strong>Story state:</strong> Laying down heavy stones → Hardening the core framework</p>

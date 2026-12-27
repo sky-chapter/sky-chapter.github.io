@@ -5,16 +5,16 @@ glyph: "♎"
 element: air
 order: 7
 mask: "the negotiator"
-date: 2026-12-27
+date: 2026-12-28
 og_image: /assets/og-libra.png
 ---
 
-- **Started as:** Establishing non-negotiable personal values.
-- **On the road:** Venus, your ruling planet, anchors your 2nd house of personal wealth, assets, and self-esteem, receiving a direct aspect from the Leo Moon in your 11th house of community. Social dynamics and group projects could test your financial or emotional boundaries. At the base of your chart, the Sun and Mercury sit in your 4th house of home and roots, squaring Saturn in your partnership sector. Domestic plans or family discussions require patience and firm boundaries rather than easy compromises. Let the dust settle before making major household declarations.
-- **Turning into:** A clearer boundary between public pleasing and private peace.
+- **Started as:** Filtering personal noise to find center.
+- **On the road:** Venus, your ruler, sits quietly in Scorpio in your 2nd house, prompting a deep-dive review of your personal values and financial dependencies. With the Capricorn Sun illuminating your 4th house of home and foundation and squaring Saturn, you are asked to set firm boundaries where you previously bent over backward to keep the peace. Harmony cannot be built on a collapsing floor.
+- **Turning into:** Replacing people-pleasing compromises with unshakable personal boundaries.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Venus (ruler) in 2nd house squared by Moon in 11th house. Sun and Mercury in 4th house; Sun squares Saturn in 7th house (2.93°).
+Venus in Scorpio (2nd house) anchors deep value assessments; Sun in Capricorn (4th house) squares Saturn in Aries (7th house), testing the structural integrity of key partnerships.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Establishing non-negotiable values → Fortifying domestic boundaries</p>
+<p class="story-state"><strong>Story state:</strong> Filtering personal noise → Enforcing structural boundaries</p>

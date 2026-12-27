@@ -5,16 +5,16 @@ glyph: "♋"
 element: water
 order: 4
 mask: "the keeper of the hearth"
-date: 2026-12-27
+date: 2026-12-28
 og_image: /assets/og-cancer.png
 ---
 
-- **Started as:** Pruning intellectual excess.
-- **On the road:** The Moon lights up your 2nd house of personal resources and self-worth, making you acutely sensitive to material and emotional security. As the Moon squares Venus in your 5th house, creative expenses or social obligations might pinch your comfort zone. Across the chart, the Sun and Mercury sit directly opposite your 1st house in your 7th house of partnerships. With Mercury squaring Neptune, a conversation with a partner or close associate might feel slippery or misunderstood. Stay anchored in your bodily rhythm rather than trying to resolve every nuance today.
-- **Turning into:** Steady consolidation of domestic peace.
+- **Started as:** Clearing relational fog to protect domestic sanctuary.
+- **On the road:** The Moon, your ruler, anchors Virgo in your 3rd house of immediate environment and communication, forming a harmonious trine to Mercury and the Sun in your 7th house of partnerships. This aspect grounds your emotional instincts into practical, clear dialogues with partners or close allies. You don't need to guess what people need today; the data is right in front of you, plain and unvarnished.
+- **Turning into:** Exchanging emotional defense mechanisms for straightforward relational transparency.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Moon in 2nd house squares Venus in 5th house (1.99°). Sun and Mercury in 7th house; Mercury squares Neptune in 10th house.
+Moon in Virgo (3rd house) trines Mercury and Sun in Capricorn (7th house, orbs ~2.47°), translating emotional intelligence into structured, highly practical relationship dialogue.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Pruning intellectual excess → Securing emotional turf</p>
+<p class="story-state"><strong>Story state:</strong> Clearing relational fog → Structuring domestic clarity</p>

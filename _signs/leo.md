@@ -5,16 +5,16 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-27
+date: 2026-12-28
 og_image: /assets/og-leo.png
 ---
 
-- **Started as:** Filtering personal noise.
-- **On the road:** You hold center stage as the Moon cruises through your 1st house, radiating warmth and magnetic presence. But the Leo Moon’s square to Venus in your 4th house reveals a tension between public expression and private comfort—perhaps home demands more attention than your social calendar allows. In your 6th house of work and daily habits, the Sun conjoins Mercury while squaring Saturn and Neptune. This configuration asks you to rein in theatrical output and focus on the unglamorous mechanics of your daily routine. A trine from Mars in your 2nd house gives you the stamina to back up your radiance with practical work.
-- **Turning into:** Grounding your personal spotlight into everyday routines.
+- **Started as:** Auditing resource sustainability and trimming excess flair.
+- **On the road:** Jupiter retrograde in your 1st house receives a conjunction from the Virgo Moon (2nd house, orb 4.4°), gently pulling your expansive vision down into the mundane ledger of your daily finances and self-worth. You are learning that true radiance isn't about spending more energy than you have; it's about making your daily habits sustainable. Trim the theatrical expenses; fund the core.
+- **Turning into:** Aligning your outward performance with your actual material reserves.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Moon in 1st house squares Venus in 4th house. Sun and Mercury in 6th house; Sun squares Saturn (2.93°) and Neptune. Mars in 2nd house trines Sun (3.93°).
+Jupiter R in Leo (1st house) conjunct Moon in Virgo (2nd house, orb 4.4°); Sun in Capricorn occupies the 6th house, demanding disciplined management of daily energy and resources.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Filtering personal noise → Structuring daily radiance</p>
+<p class="story-state"><strong>Story state:</strong> Auditing resource sustainability → Balancing the daily ledger</p>

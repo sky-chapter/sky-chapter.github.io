@@ -5,16 +5,16 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-27
+date: 2026-12-28
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Refining systems for personal resilience.
-- **On the road:** Saturn, your traditional co-ruler, anchors your 3rd house of communication and local environment, squaring the Capricorn Sun tucked away in your 12th house of behind-the-scenes processing. Your mind is buzzing with visionary ideas, but you may feel slowed down by administrative friction or private fatigue. Uranus, your modern ruler, sits retrograde in your 5th house and forms a helpful sextile to Neptune in your 2nd house, bridging creative intuition with material reality. Let go of what is failing behind the scenes so you can reboot cleanly.
-- **Turning into:** Quiet internal recalibration before your outer circle catches up.
+- **Started as:** Rewiring outdated circuits of thought.
+- **On the road:** Uranus retrograde, your ruler, sits in Gemini in your 5th house, forming a gorgeous, tight sextile to Neptune in your 3rd house (orb 0.74°). This poetic alignment supercharges your inventive capacity, blending brilliant conceptual leaps with intuitive, imaginal communication. Yet, with planets crowded in your 12th house, much of this brilliant wiring is happening behind closed doors. Let the draft brew before you patent it.
+- **Turning into:** Bringing an underground conceptual breakthrough into the light of day.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Saturn (traditional ruler) in 3rd house squares Sun in 12th house. Uranus R (modern ruler) in 5th house sextiles Neptune in 2nd house (0.79°). Moon in 7th house.
+Uranus R in Gemini (5th house) sextiles Neptune in Aries (3rd house, orb 0.74°), sparking inspired creative thought and intuitive mental clarity; 12th-house emphases call for incubation.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Refining resilience systems → Processing behind-the-scenes resets</p>
+<p class="story-state"><strong>Story state:</strong> Rewiring outdated circuits → Incubation of creative code</p>

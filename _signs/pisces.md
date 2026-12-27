@@ -5,16 +5,16 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-27
+date: 2026-12-28
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Translating emotional depth into actionable artistry.
-- **On the road:** Neptune, your modern ruler, anchors your 1st house while engaging in a precise, high-tension square with Mercury in your 11th house of community and long-term goals (0.28°). This aspect can make group dynamics feel muddy or misaligned; people may promise more than they can deliver. However, a harmonious sextile from Uranus in your 4th house offers unexpected, creative breakthroughs on the home front. Ground your empathy in physical boundaries today so you do not absorb everyone else's static.
-- **Turning into:** Clearer emotional filtering as the collective noise quiets down.
+- **Started as:** Weaving intuition into structural frames.
+- **On the road:** Neptune, your ruler, anchors your 1st house in tight sextile to Uranus, offering flashes of uncanny genius and clear vision. At the same time, Mercury square Neptune warns against letting wishful thinking cloud your professional or collaborative judgments in your 11th house. Keep your dreams vast, but write down the rules of engagement for the team. 
+- **Turning into:** Grounding inspired visions into reliable collective structures.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Neptune (ruler) in 1st house squares Mercury in 11th house (0.28°) and sextiles Uranus R in 4th house (0.79°). Sun and Mercury in 11th house. Moon in 6th house.
+Neptune in Aries (1st house) sextiles Uranus R in Gemini (5th house, orb 0.74°); Mercury squares Neptune (orb 1.85°), demanding clear boundaries between fantasy and collaborative reality.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Translating emotional depth → Filtering collective static</p>
+<p class="story-state"><strong>Story state:</strong> Weaving intuition into structure → Enforcing boundary clarity</p>
