@@ -5,16 +5,16 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2026-12-28
+date: 2026-12-29
 og_image: /assets/og-gemini.png
 ---
 
-- **Started as:** Calibrating personal output amidst high-frequency noise.
-- **On the road:** With Uranus retrograde in your 1st house squaring the Moon in Virgo (4th house, orb 1.36°), your internal domestic environment or emotional baseline feels like a vibrating wire. Mercury, your ruler, is tightly conjoined with the Capricorn Sun in your 8th house, pushing you to speak frankly about shared debts, emotional dependencies, or psychological overhead rather than skimming the surface with clever chatter.
-- **Turning into:** Cutting through conversational static to name the unspoken truth.
+- **Started as:** Measuring the load-bearing capacity
+- **On the road:** Your ruler Mercury sits conjunct the Capricorn Sun in your 8th house, squaring Saturn and Neptune while trining Mars. Your mental traffic is heavy, focused on shared resources, debts, or psychological entanglements. At the same time, Uranus retrograde in your 1st house forms a square to Jupiter in your 3rd, warning you against chasing too many scattered signals at once. Focus on the single transmission that matters.
+- **Turning into:** A sharper distillation of complex data into actionable steps.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Uranus R in Gemini (1st house) squares Moon in Virgo (4th house, orb 1.36°); Mercury conjunct Sun in Capricorn (8th house) brings deep focus to shared resources and psychological clarity.
+Mercury (ruler) at 4°44′ Capricorn in the 8th house conjunct Sun (orb 2.15°); Mercury squares Saturn (orb 3.11°) and Neptune (orb 3.43°), trines Mars (orb 4.36°). Uranus (1st) square Jupiter (3rd, orb 5.78°).
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Calibrating personal output → Decoding the underlying frequency</p>
+<p class="story-state"><strong>Story state:</strong> Measuring the load-bearing capacity → Decoding the core frequency</p>

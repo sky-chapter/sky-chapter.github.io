@@ -11,7 +11,7 @@ aquarius:
   video_id: TVXLCeVz2tQ
   watch_in_playlist_url: https://www.youtube.com/watch?v=TVXLCeVz2tQ&list=PLJP9GYIJmreY
 aries:
-  duration_s: 394
+  duration_s: 395
   embed_url: https://www.youtube-nocookie.com/embed/tfWCmC-EQts
   playlist_title: Astrology
   sign: aries
@@ -59,7 +59,7 @@ gemini:
   video_id: XkE0upMii7c
   watch_in_playlist_url: https://www.youtube.com/watch?v=XkE0upMii7c&list=PLJP9GYIJmreY
 leo:
-  duration_s: 385
+  duration_s: 386
   embed_url: https://www.youtube-nocookie.com/embed/ePgaJz4kcrQ
   playlist_title: Astrology
   sign: leo
@@ -70,7 +70,7 @@ leo:
   video_id: ePgaJz4kcrQ
   watch_in_playlist_url: https://www.youtube.com/watch?v=ePgaJz4kcrQ&list=PLJP9GYIJmreY
 libra:
-  duration_s: 348
+  duration_s: 349
   embed_url: https://www.youtube-nocookie.com/embed/HFp0QX02CVI
   playlist_title: Astrology
   sign: libra
@@ -129,7 +129,7 @@ taurus:
   video_id: 3AXBkVzrtWc
   watch_in_playlist_url: https://www.youtube.com/watch?v=3AXBkVzrtWc&list=PLJP9GYIJmreY
 virgo:
-  duration_s: 395
+  duration_s: 396
   embed_url: https://www.youtube-nocookie.com/embed/XyE_ocA8eys
   playlist_title: Astrology
   sign: virgo

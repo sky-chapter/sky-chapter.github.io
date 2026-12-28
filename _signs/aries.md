@@ -5,16 +5,16 @@ glyph: "♈"
 element: fire
 order: 1
 mask: "the racer"
-date: 2026-12-28
+date: 2026-12-29
 og_image: /assets/og-aries.png
 ---
 
-- **Started as:** Refining the route against sudden physical restrictions.
-- **On the road:** With your ruler Mars stationed in analytical Virgo in your 6th house, alongside Saturn and Neptune anchoring your 1st house, you are forced to stop sprinting and start checking your tire pressure. A tight square between the Capricorn Sun (10th house) and Saturn (1st house) puts immense friction on your professional ambitions, demanding that your personal stamina matches your external goals. You can't outrun a weak joint in the framework.
-- **Turning into:** A sudden realization that slowing down is the only way to finish the race intact.
+- **Started as:** Refining the route
+- **On the road:** With your ruler Mars sitting steady in Virgo in your 6th house, speed takes a backseat to mechanics. A tight Sun-Saturn square in your 1st and 10th houses creates an unavoidable checkpoint: your raw drive collides with hard institutional reality. You cannot sprint through a wall; you have to inspect the mortar. Lean into the Uranus-Neptune sextile bridging your 1st and 3rd houses to find an inventive, off-road detour around legacy bottlenecks.
+- **Turning into:** A sudden realization that slowing down is the only way to keep moving.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Sun in Capricorn (10th house) squares Saturn in Aries (1st house, orb 1.94°); Mars in Virgo occupies the 6th house, linking daily execution to physical limits while Saturn and Neptune anchor identity.
+Mars (ruler) at 9°06′ Virgo in the 6th house. Sun at 6°53′ Capricorn (10th) squares Saturn at 7°51′ Aries (1st, orb 0.96°). Uranus (3rd) sextile Neptune (1st, orb 0.7°).
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Refining the route → Inspecting the structural integrity</p>
+<p class="story-state"><strong>Story state:</strong> Refining the route → Inspecting the structural friction</p>

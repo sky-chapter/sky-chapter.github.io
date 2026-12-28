@@ -5,16 +5,16 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2026-12-28
+date: 2026-12-29
 og_image: /assets/og-virgo.png
 ---
 
-- **Started as:** Pruning intellectual excess and securing emotional turf.
-- **On the road:** You are the epicenter of today's earthy pragmatism. With the Moon and Mars both visiting your 1st house—and the Moon trining Mercury in your 5th house—your mind is a razor-sharp instrument of creative organization. Yet, Neptune squaring Mercury reminds you not to get so lost in the spreadsheets that you miss the human element. Fix the system, but leave room for error.
-- **Turning into:** Transitioning from frantic data collection to compassionate synthesis.
+- **Started as:** Decoding the underlying frequency
+- **On the road:** You are hosting the Moon and Mars directly in your 1st house, giving you an immediate, kinetic grasp on what needs fixing right now. Your ruler Mercury sits in Capricorn in your 5th house, trining your home-base Mars while squaring Saturn and Neptune. This turns your analytical eye toward creative output, romance, and personal projects. No detail is too small to inspect; no shortcut will survive today's test.
+- **Turning into:** An airtight checklist for your upcoming personal pivots.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Moon and Mars in Virgo (1st house); Moon trines Mercury in Capricorn (5th house, orb 2.47°); Mercury squares Neptune (orb 1.85°), warning against over-idealizing complex plans.
+Moon and Mars (9°06′) conjunct in the 1st house. Mercury (ruler) at 4°44′ Capricorn in the 5th house trines Mars (orb 4.36°) and squares Saturn (8th, orb 3.11°).
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Pruning intellectual excess → Sharpening creative execution</p>
+<p class="story-state"><strong>Story state:</strong> Decoding the underlying frequency → Cataloging structural flaws</p>

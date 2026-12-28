@@ -5,16 +5,16 @@ glyph: "♎"
 element: air
 order: 7
 mask: "the negotiator"
-date: 2026-12-28
+date: 2026-12-29
 og_image: /assets/og-libra.png
 ---
 
-- **Started as:** Filtering personal noise to find center.
-- **On the road:** Venus, your ruler, sits quietly in Scorpio in your 2nd house, prompting a deep-dive review of your personal values and financial dependencies. With the Capricorn Sun illuminating your 4th house of home and foundation and squaring Saturn, you are asked to set firm boundaries where you previously bent over backward to keep the peace. Harmony cannot be built on a collapsing floor.
-- **Turning into:** Replacing people-pleasing compromises with unshakable personal boundaries.
+- **Started as:** Clearing relational fog
+- **On the road:** Your ruler Venus anchors down in Scorpio in your 2nd house, receiving a stabilizing sextile from the Virgo Moon in your 12th. You are assessing the energetic and financial cost of recent compromises. Meanwhile, the Capricorn Sun and Mercury square Saturn from your 4th house, highlighting domestic tensions or structural upkeep at home that require immediate, non-negotiable attention.
+- **Turning into:** A quiet, decisive re-allocation of your personal resources.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Venus in Scorpio (2nd house) anchors deep value assessments; Sun in Capricorn (4th house) squares Saturn in Aries (7th house), testing the structural integrity of key partnerships.
+Venus (ruler) at 20°09′ Scorpio in the 2nd house sextiles Moon (12th, orb 5.46°). Sun and Mercury in Capricorn occupy the 4th house, squaring Saturn in the 7th.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Filtering personal noise → Enforcing structural boundaries</p>
+<p class="story-state"><strong>Story state:</strong> Clearing relational fog → Balancing material foundations</p>

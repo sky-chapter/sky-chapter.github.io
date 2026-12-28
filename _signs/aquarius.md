@@ -5,16 +5,16 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-28
+date: 2026-12-29
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Rewiring outdated circuits of thought.
-- **On the road:** Uranus retrograde, your ruler, sits in Gemini in your 5th house, forming a gorgeous, tight sextile to Neptune in your 3rd house (orb 0.74°). This poetic alignment supercharges your inventive capacity, blending brilliant conceptual leaps with intuitive, imaginal communication. Yet, with planets crowded in your 12th house, much of this brilliant wiring is happening behind closed doors. Let the draft brew before you patent it.
-- **Turning into:** Bringing an underground conceptual breakthrough into the light of day.
+- **Started as:** Pruning intellectual excess
+- **On the road:** Your traditional ruler Saturn sits in Aries in your 3rd house, squaring the Capricorn Sun and Mercury tucked away in your 12th house. Modern co-ruler Uranus retrograde in your 5th house sextiles Neptune in your 3rd while squaring Jupiter in your 7th. This sky asks you to withdraw from the noise and test your brilliant concepts in the laboratory of quiet solitude. Ideas must be stress-tested before they face the public.
+- **Turning into:** A brilliant breakthrough forged in absolute silence.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Uranus R in Gemini (5th house) sextiles Neptune in Aries (3rd house, orb 0.74°), sparking inspired creative thought and intuitive mental clarity; 12th-house emphases call for incubation.
+Saturn (traditional ruler) at 7°51′ Aries in the 3rd house squares Sun and Mercury in Capricorn (12th). Uranus (modern co-ruler, 5th, R) sextiles Neptune (3rd, orb 0.7°) and squares Jupiter (7th).
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Rewiring outdated circuits → Incubation of creative code</p>
+<p class="story-state"><strong>Story state:</strong> Pruning intellectual excess → Isolating the core variable</p>

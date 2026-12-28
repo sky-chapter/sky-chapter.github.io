@@ -5,16 +5,16 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-28
+date: 2026-12-29
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Weaving intuition into structural frames.
-- **On the road:** Neptune, your ruler, anchors your 1st house in tight sextile to Uranus, offering flashes of uncanny genius and clear vision. At the same time, Mercury square Neptune warns against letting wishful thinking cloud your professional or collaborative judgments in your 11th house. Keep your dreams vast, but write down the rules of engagement for the team. 
-- **Turning into:** Grounding inspired visions into reliable collective structures.
+- **Started as:** Sharpening creative execution
+- **On the road:** Your modern ruler Neptune sits in Aries in your 2nd house, forming a tight, sublime sextile to Uranus in your 4th while receiving squares from Mercury and the Sun in your 11th. Group dynamics or professional networks may challenge your idealist visions, demanding hard proof and practical budgets. Let the Virgo Moon in your 7th house help you ground your relational ideals into mutual agreements that actually hold weight.
+- **Turning into:** A clear boundary between your dreams and other people's projections.
 <details class="profi"><summary>Profi (tap)</summary>
 
-Neptune in Aries (1st house) sextiles Uranus R in Gemini (5th house, orb 0.74°); Mercury squares Neptune (orb 1.85°), demanding clear boundaries between fantasy and collaborative reality.
+Neptune (ruler) at 1°19′ Aries in the 2nd house sextiles Uranus (4th, orb 0.7°) and squares Mercury (11th, orb 3.43°). Sun and Mercury occupy the 11th house; Moon in Virgo sits in the 7th.
 
 </details>
-<p class="story-state"><strong>Story state:</strong> Weaving intuition into structure → Enforcing boundary clarity</p>
+<p class="story-state"><strong>Story state:</strong> Sharpening creative execution → Grounding ideals in mutual agreements</p>
