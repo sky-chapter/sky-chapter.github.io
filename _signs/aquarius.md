@@ -5,16 +5,14 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-29
+date: 2026-12-30
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Pruning intellectual excess
-- **On the road:** Your traditional ruler Saturn sits in Aries in your 3rd house, squaring the Capricorn Sun and Mercury tucked away in your 12th house. Modern co-ruler Uranus retrograde in your 5th house sextiles Neptune in your 3rd while squaring Jupiter in your 7th. This sky asks you to withdraw from the noise and test your brilliant concepts in the laboratory of quiet solitude. Ideas must be stress-tested before they face the public.
-- **Turning into:** A brilliant breakthrough forged in absolute silence.
+- **Started as:** Testing the endurance of ideas.
+- **On the road:** With Uranus in your 5th house, your ideas are electric, but they are meeting resistance from your environment. You need to ground your inventions in reality rather than just letting them float in the ether of "what could be."
+- **Turning into:** A pragmatic pivot in your creative process.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Saturn (traditional ruler) at 7°51′ Aries in the 3rd house squares Sun and Mercury in Capricorn (12th). Uranus (modern co-ruler, 5th, R) sextiles Neptune (3rd, orb 0.7°) and squares Jupiter (7th).
-
+Uranus in 5th sextile Neptune in 3rd. Creative innovation meeting communication hurdles.
 </details>
-<p class="story-state"><strong>Story state:</strong> Pruning intellectual excess → Isolating the core variable</p>
+<p class="story-state"><strong>Story state:</strong> Testing the endurance of ideas → Grounding the invention</p>

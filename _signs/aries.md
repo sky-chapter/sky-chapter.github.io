@@ -5,16 +5,14 @@ glyph: "♈"
 element: fire
 order: 1
 mask: "the racer"
-date: 2026-12-29
+date: 2026-12-30
 og_image: /assets/og-aries.png
 ---
 
-- **Started as:** Refining the route
-- **On the road:** With your ruler Mars sitting steady in Virgo in your 6th house, speed takes a backseat to mechanics. A tight Sun-Saturn square in your 1st and 10th houses creates an unavoidable checkpoint: your raw drive collides with hard institutional reality. You cannot sprint through a wall; you have to inspect the mortar. Lean into the Uranus-Neptune sextile bridging your 1st and 3rd houses to find an inventive, off-road detour around legacy bottlenecks.
-- **Turning into:** A sudden realization that slowing down is the only way to keep moving.
+- **Started as:** Refining the route.
+- **On the road:** The Sun and Mercury in your 10th house are crashing hard into Saturn in your 1st. You want to sprint, but the universe is demanding a structural audit of your very identity. You cannot outrun a foundation that isn't level.
+- **Turning into:** A realization that slowing down is the only way to pick up real speed.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Mars (ruler) at 9°06′ Virgo in the 6th house. Sun at 6°53′ Capricorn (10th) squares Saturn at 7°51′ Aries (1st, orb 0.96°). Uranus (3rd) sextile Neptune (1st, orb 0.7°).
-
+Sun/Mercury in 10th square Saturn in 1st (exact). Total focus on career/reputation vs. personal endurance.
 </details>
-<p class="story-state"><strong>Story state:</strong> Refining the route → Inspecting the structural friction</p>
+<p class="story-state"><strong>Story state:</strong> Refining the route → Facing the structural audit</p>

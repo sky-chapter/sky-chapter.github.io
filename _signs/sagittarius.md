@@ -5,16 +5,14 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-12-29
+date: 2026-12-30
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** Auditing resource sustainability
-- **On the road:** Your ruler Jupiter sits retrograde in Leo in your 9th house, squaring Uranus in your 7th. This aspect tests your broad philosophies against the unpredictable demands of partnerships. Simultaneously, the Capricorn Sun and Mercury in your 2nd house square Saturn, asking you to look closely at your cash flow, material security, and what you are willing to sacrifice for long-term stability.
-- **Turning into:** A pragmatic recalibration of your expansion goals.
+- **Started as:** Decoding the core frequency.
+- **On the road:** The Sun and Mercury in your 2nd house are squaring Saturn in your 5th. You’re questioning if your creative joy is worth the financial cost. The "traveler" is finding that some paths require a heavy toll.
+- **Turning into:** A more selective approach to your resources.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Jupiter (ruler) at 26°14′ Leo R in the 9th house squares Uranus (7th, orb 5.78°). Sun and Mercury in Capricorn occupy the 2nd house, squaring Saturn in the 5th.
-
+Sun/Mercury in 2nd square Saturn in 5th. Resource management vs. creative risk.
 </details>
-<p class="story-state"><strong>Story state:</strong> Auditing resource sustainability → Grounding the grand vision</p>
+<p class="story-state"><strong>Story state:</strong> Decoding the core frequency → Budgeting the joy</p>

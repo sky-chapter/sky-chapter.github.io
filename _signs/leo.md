@@ -5,16 +5,14 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-29
+date: 2026-12-30
 og_image: /assets/og-leo.png
 ---
 
-- **Started as:** Calibrating personal output
-- **On the road:** Your ruler, the Sun, sits in Capricorn in your 6th house alongside Mercury, forming a tense square to Saturn while trining Mars in Virgo (your 2nd house). This configuration links your daily labor directly to your long-term vitality. Jupiter retrograde in your 1st house squares Uranus, suggesting that outward displays of brilliance must now bow to behind-the-scenes system maintenance and budget audits.
-- **Turning into:** A renewed commitment to sustainable daily habits over flashy stunts.
+- **Started as:** Measuring the load-bearing capacity.
+- **On the road:** Venus in your 4th house is squaring Jupiter in your 1st. You’re trying to expand your personal brand, but your home life or emotional base feels like it’s pulling back. Don't sacrifice your roots for the sake of the spotlight.
+- **Turning into:** A deeper focus on emotional stability.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Sun (ruler) at 6°53′ Capricorn in the 6th house squares Saturn (9th, orb 0.96°) and trines Mars (2nd, orb 2.21°). Jupiter (1st, R) squares Uranus (11th, orb 5.78°).
-
+Venus in 4th square Jupiter in 1st. Domestic desires clashing with personal expansion.
 </details>
-<p class="story-state"><strong>Story state:</strong> Calibrating personal output → Auditing daily sustainability</p>
+<p class="story-state"><strong>Story state:</strong> Measuring the load-bearing capacity → Grounding the spotlight</p>
