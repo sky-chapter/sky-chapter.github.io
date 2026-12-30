@@ -5,14 +5,14 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-30
+date: 2026-12-31
 og_image: /assets/og-pisces.png
 ---
 
-- **Started as:** Refining the dream's architecture.
-- **On the road:** Neptune in your 1st house is being challenged by the Moon. The dream is beautiful, but the reality check is arriving. You have to decide which parts of your vision are actually sustainable in the physical world.
-- **Turning into:** A more focused, albeit smaller, vision.
+- **Started as:** Weaving the vision.
+- **On the road:** Neptune in your sign is sextile Uranus. The dream is becoming technical. You are realizing that to manifest your vision, you need to treat your inspiration like a professional project, not just a passing mood.
+- **Turning into:** A more disciplined approach to your creative process.
 <details class="profi"><summary>Profi (tap)</summary>
-Neptune in 1st opposing Moon in 7th. Personal dreams vs. relational reality.
+Neptune (1st house) sextiles Uranus (4th house). Your internal vision is aligning with your physical environment.
 </details>
-<p class="story-state"><strong>Story state:</strong> Refining the dream's architecture → Manifesting the core</p>
+<p class="story-state"><strong>Story state:</strong> Weaving the vision → Disciplining the inspiration</p>

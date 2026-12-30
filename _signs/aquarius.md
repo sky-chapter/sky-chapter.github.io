@@ -5,14 +5,14 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-30
+date: 2026-12-31
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Testing the endurance of ideas.
-- **On the road:** With Uranus in your 5th house, your ideas are electric, but they are meeting resistance from your environment. You need to ground your inventions in reality rather than just letting them float in the ether of "what could be."
-- **Turning into:** A pragmatic pivot in your creative process.
+- **Started as:** Designing the future.
+- **On the road:** Uranus, your ruler, is sextile Neptune. You are having a quiet breakthrough about what you need to let go of to make room for your new invention. The future is not built on what you add, but what you subtract.
+- **Turning into:** A minimalist approach to innovation.
 <details class="profi"><summary>Profi (tap)</summary>
-Uranus in 5th sextile Neptune in 3rd. Creative innovation meeting communication hurdles.
+Uranus (5th house) sextiles Neptune (3rd house). Creative ideas are finding practical, communicative expression.
 </details>
-<p class="story-state"><strong>Story state:</strong> Testing the endurance of ideas → Grounding the invention</p>
+<p class="story-state"><strong>Story state:</strong> Designing the future → Subtracting the excess</p>

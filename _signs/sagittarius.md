@@ -5,14 +5,14 @@ glyph: "♐"
 element: fire
 order: 9
 mask: "the traveler"
-date: 2026-12-30
+date: 2026-12-31
 og_image: /assets/og-sagittarius.png
 ---
 
-- **Started as:** Decoding the core frequency.
-- **On the road:** The Sun and Mercury in your 2nd house are squaring Saturn in your 5th. You’re questioning if your creative joy is worth the financial cost. The "traveler" is finding that some paths require a heavy toll.
-- **Turning into:** A more selective approach to your resources.
+- **Started as:** Mapping the horizon.
+- **On the road:** Your ruler, Jupiter, is retrograde and under pressure from Venus. You are realizing that the "distant horizon" you’ve been chasing is actually found in the small, mundane details of your daily life.
+- **Turning into:** A newfound appreciation for the "here and now."
 <details class="profi"><summary>Profi (tap)</summary>
-Sun/Mercury in 2nd square Saturn in 5th. Resource management vs. creative risk.
+Jupiter (9th house) squares Venus (12th house). Hidden values are clashing with your broader philosophies.
 </details>
-<p class="story-state"><strong>Story state:</strong> Decoding the core frequency → Budgeting the joy</p>
+<p class="story-state"><strong>Story state:</strong> Mapping the horizon → Grounding the vision</p>

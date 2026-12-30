@@ -5,14 +5,14 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2026-12-30
+date: 2026-12-31
 og_image: /assets/og-virgo.png
 ---
 
 - **Started as:** Tending hidden roots.
-- **On the road:** The Moon is in your 1st house, opposing Neptune in your 8th. You are seeing the flaws in your own logic, but don't let the confusion paralyze you. Use the Sun-Mars trine to take practical action on the details you've uncovered.
-- **Turning into:** A sharper, more ruthless editing of your daily habits.
+- **On the road:** With Mars in your sign trining the Sun, your ability to organize the chaos is at an all-time high. You are refining your archives, discarding the data that no longer serves your current, more grounded trajectory.
+- **Turning into:** A simplified filing system for your life.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in 1st opposing Neptune in 8th. Sun/Mars trine 5th/1st.
+Mars (1st house) trines the Sun (5th house). Your physical energy is perfectly aligned with your creative output.
 </details>
 <p class="story-state"><strong>Story state:</strong> Tending hidden roots → Refining the archives</p>

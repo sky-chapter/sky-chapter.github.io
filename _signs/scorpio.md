@@ -5,14 +5,14 @@ glyph: "♏"
 element: water
 order: 8
 mask: "the investigator"
-date: 2026-12-30
+date: 2026-12-31
 og_image: /assets/og-scorpio.png
 ---
 
-- **Started as:** Auditing daily sustainability.
-- **On the road:** Venus in your 1st house is squaring Jupiter in your 10th. You’re charming, but your ambition might be writing checks your current daily routine can’t cash. Watch for a disconnect between your public image and your private capacity.
-- **Turning into:** A more realistic appraisal of your influence.
+- **Started as:** Uncovering the truth.
+- **On the road:** Venus in your sign is squaring Jupiter. You are investigating the cost of your own growth. If a connection is stifling your evolution, you have the evidence you need to make a move.
+- **Turning into:** A definitive decision regarding your closest alliances.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus in 1st square Jupiter in 10th. Personal presence vs. professional growth.
+Venus (1st house) squares Jupiter (10th house). Personal values are clashing with professional or long-term goals.
 </details>
-<p class="story-state"><strong>Story state:</strong> Auditing daily sustainability → Aligning image with output</p>
+<p class="story-state"><strong>Story state:</strong> Uncovering the truth → Deciding on alliances</p>

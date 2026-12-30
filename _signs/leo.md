@@ -5,14 +5,14 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-30
+date: 2026-12-31
 og_image: /assets/og-leo.png
 ---
 
 - **Started as:** Measuring the load-bearing capacity.
-- **On the road:** Venus in your 4th house is squaring Jupiter in your 1st. You’re trying to expand your personal brand, but your home life or emotional base feels like it’s pulling back. Don't sacrifice your roots for the sake of the spotlight.
-- **Turning into:** A deeper focus on emotional stability.
+- **On the road:** Jupiter in your house of self is squaring Venus. You are realizing that the "spotlight" you’ve been chasing requires a level of maintenance that is currently unsustainable. You are grounding your ambition in reality.
+- **Turning into:** A more authentic, less performative version of your shine.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus in 4th square Jupiter in 1st. Domestic desires clashing with personal expansion.
+Jupiter (1st house) squares Venus (4th house). A tension between your need for expansion and your need for private stability.
 </details>
 <p class="story-state"><strong>Story state:</strong> Measuring the load-bearing capacity → Grounding the spotlight</p>

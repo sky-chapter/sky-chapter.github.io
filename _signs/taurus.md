@@ -5,14 +5,14 @@ glyph: "♉"
 element: earth
 order: 2
 mask: "the gardener"
-date: 2026-12-30
+date: 2026-12-31
 og_image: /assets/og-taurus.png
 ---
 
 - **Started as:** Inspecting the structural friction.
-- **On the road:** With the Moon moving through your 5th house, your creative projects are feeling the strain of your long-term goals. You’re being asked to see if your "fun" is actually an investment or just a distraction from the work at hand.
-- **Turning into:** A more disciplined approach to your creative output.
+- **On the road:** Venus in Scorpio challenges your Jupiterian expansion. You are auditing your creative investments, realizing that some projects are draining the very soil they were meant to enrich. It is time to prune the overgrown vines.
+- **Turning into:** A leaner, more sustainable garden.
 <details class="profi"><summary>Profi (tap)</summary>
-Moon in 5th house trining Uranus in 2nd. Creative impulses are being filtered through a lens of financial/resource reality.
+Venus (7th house) squares Jupiter (4th house). Relational and home-based resources are under review.
 </details>
 <p class="story-state"><strong>Story state:</strong> Inspecting the structural friction → Auditing creative investments</p>
