@@ -5,14 +5,14 @@ glyph: "♓"
 element: water
 order: 12
 mask: "the dreamer"
-date: 2026-12-31
+date: 2027-01-01
 og_image: /assets/og-pisces.png
 ---
 
 - **Started as:** Weaving the vision.
-- **On the road:** Neptune in your sign is sextile Uranus. The dream is becoming technical. You are realizing that to manifest your vision, you need to treat your inspiration like a professional project, not just a passing mood.
-- **Turning into:** A more disciplined approach to your creative process.
+- **On the road:** Neptune in your first house sextiles Uranus in your fourth. Your home life and your identity are in a gentle, transformative flux. The Sun and Mercury in your eleventh house suggest that your community is the best place to test your new, more grounded vision.
+- **Turning into:** A more practical application of your dreams.
 <details class="profi"><summary>Profi (tap)</summary>
-Neptune (1st house) sextiles Uranus (4th house). Your internal vision is aligning with your physical environment.
+Neptune (1st) sextile Uranus (4th). Sun/Mercury (11th) trine Mars (7th). Bridging the gap between fantasy and social utility.
 </details>
-<p class="story-state"><strong>Story state:</strong> Weaving the vision → Disciplining the inspiration</p>
+<p class="story-state"><strong>Story state:</strong> Weaving the vision → Anchoring the dream in community.</p>

@@ -5,14 +5,14 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2026-12-31
+date: 2027-01-01
 og_image: /assets/og-gemini.png
 ---
 
-- **Started as:** Inspecting the structural integrity.
-- **On the road:** Uranus in your sign is harmonizing with Neptune, offering a flash of intuition regarding your hidden debts. You are finally seeing the "invisible" costs of your recent commitments. Stop running messages and start reading the fine print.
-- **Turning into:** A realization that some debts are emotional, not just financial.
+- **Started as:** Inspecting the structural friction.
+- **On the road:** Your ruler, Mercury, is deep in your eighth house, conjoined with the Sun. You are looking at the fine print of shared resources. The sextile between Uranus in your first and Neptune in your eleventh suggests that your personal identity is shifting to accommodate a wider social network.
+- **Turning into:** A quiet resolution regarding debt or shared assets.
 <details class="profi"><summary>Profi (tap)</summary>
-Uranus (1st house) sextiles Neptune (11th house). Sudden clarity on group dynamics and long-term goals.
+Mercury (8th) trines Mars (4th). Uranus (1st) sextile Neptune (11th). Deep dive into psychological and financial mechanics.
 </details>
-<p class="story-state"><strong>Story state:</strong> Inspecting the structural integrity → Cataloging hidden debts</p>
+<p class="story-state"><strong>Story state:</strong> Inspecting the structural friction → Auditing shared debts.</p>

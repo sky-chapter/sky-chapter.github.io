@@ -5,14 +5,14 @@ glyph: "♉"
 element: earth
 order: 2
 mask: "the gardener"
-date: 2026-12-31
+date: 2027-01-01
 og_image: /assets/og-taurus.png
 ---
 
-- **Started as:** Inspecting the structural friction.
-- **On the road:** Venus in Scorpio challenges your Jupiterian expansion. You are auditing your creative investments, realizing that some projects are draining the very soil they were meant to enrich. It is time to prune the overgrown vines.
-- **Turning into:** A leaner, more sustainable garden.
+- **Started as:** Facing the structural audit.
+- **On the road:** Your ruler, Venus, sits in your seventh house, squaring Jupiter. You are reassessing the cost of your partnerships. The Sun and Mercury in your ninth house urge you to broaden your philosophy, but only after you have cleared the weeds from your shared agreements.
+- **Turning into:** A clearer understanding of who shares your long-term goals.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus (7th house) squares Jupiter (4th house). Relational and home-based resources are under review.
+Venus (7th) square Jupiter (4th). Sun/Mercury (9th) provide the intellectual framework to re-evaluate relational commitments.
 </details>
-<p class="story-state"><strong>Story state:</strong> Inspecting the structural friction → Auditing creative investments</p>
+<p class="story-state"><strong>Story state:</strong> Facing the structural audit → Pruning relational investments.</p>

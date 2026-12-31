@@ -5,14 +5,14 @@ glyph: "♑"
 element: earth
 order: 10
 mask: "the builder"
-date: 2026-12-31
+date: 2027-01-01
 og_image: /assets/og-capricorn.png
 ---
 
 - **Started as:** Laying the cornerstone.
-- **On the road:** The Sun and Mercury are conjunct in your sign, squaring Saturn. This is the ultimate audit. You are looking at the blueprints of your life and realizing exactly where the structural load is too heavy.
-- **Turning into:** A lighter, more resilient foundation.
+- **On the road:** The Sun and Mercury in your first house are conjoined, giving you a singular, laser-like focus on your own identity. The square to Saturn in your fourth house is the "structural audit" coming to fruition. You are the architect, the inspector, and the builder today.
+- **Turning into:** A more robust and honest sense of self.
 <details class="profi"><summary>Profi (tap)</summary>
-Sun/Mercury (1st house) square Saturn (4th house). The weight of your own ambition is testing your foundation.
+Sun/Mercury (1st) square Saturn (4th). This is the culmination of your internal structural review.
 </details>
-<p class="story-state"><strong>Story state:</strong> Laying the cornerstone → Auditing the blueprint</p>
+<p class="story-state"><strong>Story state:</strong> Laying the cornerstone → Solidifying the foundation.</p>

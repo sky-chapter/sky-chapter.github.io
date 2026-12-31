@@ -5,14 +5,14 @@ glyph: "♌"
 element: fire
 order: 5
 mask: "the star"
-date: 2026-12-31
+date: 2027-01-01
 og_image: /assets/og-leo.png
 ---
 
-- **Started as:** Measuring the load-bearing capacity.
-- **On the road:** Jupiter in your house of self is squaring Venus. You are realizing that the "spotlight" you’ve been chasing requires a level of maintenance that is currently unsustainable. You are grounding your ambition in reality.
-- **Turning into:** A more authentic, less performative version of your shine.
+- **Started as:** Tending shared roots.
+- **On the road:** Your ruler, the Sun, is in your sixth house of daily rituals. It is time to treat your routine like a high-stakes project. The Moon in your third house sextiles Jupiter in your first, giving you the emotional intelligence to speak your needs clearly.
+- **Turning into:** A more efficient, less performative daily rhythm.
 <details class="profi"><summary>Profi (tap)</summary>
-Jupiter (1st house) squares Venus (4th house). A tension between your need for expansion and your need for private stability.
+Sun/Mercury (6th) trine Mars (2nd). Moon (3rd) sextile Jupiter (1st). Focus on operational efficiency and health.
 </details>
-<p class="story-state"><strong>Story state:</strong> Measuring the load-bearing capacity → Grounding the spotlight</p>
+<p class="story-state"><strong>Story state:</strong> Tending shared roots → Streamlining the daily grind.</p>

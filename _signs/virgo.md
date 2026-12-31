@@ -5,14 +5,14 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2026-12-31
+date: 2027-01-01
 og_image: /assets/og-virgo.png
 ---
 
-- **Started as:** Tending hidden roots.
-- **On the road:** With Mars in your sign trining the Sun, your ability to organize the chaos is at an all-time high. You are refining your archives, discarding the data that no longer serves your current, more grounded trajectory.
-- **Turning into:** A simplified filing system for your life.
+- **Started as:** Measuring the load-bearing capacity.
+- **On the road:** Your ruler, Mercury, is in your fifth house, trining Mars in your first. You have the raw energy to reorganize your creative output. If a project isn't paying dividends, you are now equipped to archive it properly rather than letting it sit and gather dust.
+- **Turning into:** A leaner, more focused creative portfolio.
 <details class="profi"><summary>Profi (tap)</summary>
-Mars (1st house) trines the Sun (5th house). Your physical energy is perfectly aligned with your creative output.
+Mercury (5th) trine Mars (1st). Focus on applying tactical precision to creative endeavors.
 </details>
-<p class="story-state"><strong>Story state:</strong> Tending hidden roots → Refining the archives</p>
+<p class="story-state"><strong>Story state:</strong> Measuring the load-bearing capacity → Cataloging creative assets.</p>

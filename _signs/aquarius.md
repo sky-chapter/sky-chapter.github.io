@@ -5,14 +5,14 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2026-12-31
+date: 2027-01-01
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Designing the future.
-- **On the road:** Uranus, your ruler, is sextile Neptune. You are having a quiet breakthrough about what you need to let go of to make room for your new invention. The future is not built on what you add, but what you subtract.
-- **Turning into:** A minimalist approach to innovation.
+- **Started as:** Drafting the blueprint.
+- **On the road:** With the Sun and Mercury in your twelfth house, the best ideas are currently forming in the dark. Your ruler, Saturn, in your third house, asks you to communicate these ideas with extreme precision. Don't rush to share; verify the mechanics first.
+- **Turning into:** A hidden breakthrough that is ready to be tested.
 <details class="profi"><summary>Profi (tap)</summary>
-Uranus (5th house) sextiles Neptune (3rd house). Creative ideas are finding practical, communicative expression.
+Sun/Mercury (12th) square Saturn (3rd). Saturn (3rd) sextile/trine aspects suggest a need for structured, quiet mental work.
 </details>
-<p class="story-state"><strong>Story state:</strong> Designing the future → Subtracting the excess</p>
+<p class="story-state"><strong>Story state:</strong> Drafting the blueprint → Preparing the prototype.</p>
