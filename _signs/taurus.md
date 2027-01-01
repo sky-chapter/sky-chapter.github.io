@@ -5,14 +5,16 @@ glyph: "♉"
 element: earth
 order: 2
 mask: "the gardener"
-date: 2027-01-01
+date: 2027-01-02
 og_image: /assets/og-taurus.png
 ---
 
 - **Started as:** Facing the structural audit.
-- **On the road:** Your ruler, Venus, sits in your seventh house, squaring Jupiter. You are reassessing the cost of your partnerships. The Sun and Mercury in your ninth house urge you to broaden your philosophy, but only after you have cleared the weeds from your shared agreements.
-- **Turning into:** A clearer understanding of who shares your long-term goals.
+- **On the road:** The Sun and Mercury occupy your 9th house of expansion, squaring Saturn in your 12th, which asks you to look honestly at where grand philosophies meet quiet institutional limits. Meanwhile, Venus in your 7th house squares Jupiter in your 4th (retrograde), creating friction between domestic comfort and outward relational commitments. Pruning isn't punishment; it's how the garden survives the frost.
+- **Turning into:** A calmer consensus once the relational trimming is complete.
 <details class="profi"><summary>Profi (tap)</summary>
-Venus (7th) square Jupiter (4th). Sun/Mercury (9th) provide the intellectual framework to re-evaluate relational commitments.
+
+Sun and Mercury in Capricorn (9th house) square Saturn in Aries (12th house). Venus in Scorpio (7th house) squares Jupiter in Leo R (4th house). Uranus in Gemini sits in your 2nd house.
+
 </details>
 <p class="story-state"><strong>Story state:</strong> Facing the structural audit → Pruning relational investments.</p>
