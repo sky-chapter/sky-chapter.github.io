@@ -5,16 +5,14 @@ glyph: "♏"
 element: water
 order: 8
 mask: "the investigator"
-date: 2027-01-02
+date: 2027-01-03
 og_image: /assets/og-scorpio.png
 ---
 
-- **Started as:** Uncovering hidden structural cracks.
-- **On the road:** The Moon graces your 1st house, heightening your native radar for truth and vulnerability. It forms a precise, supportive sextile to Mars in your 11th house, aligning your emotional instincts with your long-term networks. With Venus also in your 1st house squaring Jupiter, your personal magnetism is undeniable, but it requires honest internal accounting regarding shared ambitions.
-- **Turning into:** A deeper sense of self-possession as external noise fades.
+- **Started as:** Uncovering the hidden motives.
+- **On the road:** With the Moon in your sign, you are the observer of your own life. The Moon's sextile to Mercury allows you to speak your findings into reality. You are finally ready to name the underlying issue that has been stalling your momentum.
+- **Turning into:** A decisive shift in how you communicate your needs.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Moon (6°45′ Scorpio) and Venus (24°07′ Scorpio) in the 1st house. Moon sextiles Mars in Virgo (11th house). Venus squares Jupiter R in Leo (10th house). Sun and Mercury occupy the 3rd house.
-
+Moon in 1st house sextile Mercury in 3rd. Your emotional intelligence is currently your greatest asset for cutting through communication static.
 </details>
-<p class="story-state"><strong>Story state:</strong> Uncovering hidden structural cracks → Solidifying personal sovereignty.</p>
+<p class="story-state"><strong>Story state:</strong> Uncovering the hidden motives → Speaking the truth.</p>

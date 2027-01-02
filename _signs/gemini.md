@@ -5,16 +5,14 @@ glyph: "♊"
 element: air
 order: 3
 mask: "the signal-runner"
-date: 2027-01-02
+date: 2027-01-03
 og_image: /assets/og-gemini.png
 ---
 
 - **Started as:** Inspecting the structural friction.
-- **On the road:** Your ruling planet Mercury is tightly conjoined with the Sun in Capricorn within your 8th house of shared resources and deep entanglements, squaring Saturn. This means your usual rapid-fire data collection must slow down to audit joint accounts or emotional contracts. Backed by a clean Uranus-Neptune sextile, you can translate abstract anxieties into a concrete ledger.
-- **Turning into:** A clearer signal regarding what debt or obligation needs immediate restructuring.
+- **On the road:** Uranus sextile Neptune keeps your intuition sharp, even as Mercury (your ruler) aligns with the Sun to force a deep look at shared debts. You are finally seeing where the "friction" was actually a warning sign about unsustainable commitments.
+- **Turning into:** A clearer understanding of what you owe to yourself versus others.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Sun-Mercury conjunction (10°-11° Capricorn) in the 8th house squares Saturn in Aries (11th house). Uranus R (1°53′ Gemini) in the 1st house sextiles Neptune in Aries (11th house) and squares Jupiter R in Leo (3rd house).
-
+Mercury in 8th house square Saturn in 11th. The data is in; the intellectual weight of your obligations is shifting toward a more manageable, simplified structure.
 </details>
 <p class="story-state"><strong>Story state:</strong> Inspecting the structural friction → Auditing shared debts.</p>

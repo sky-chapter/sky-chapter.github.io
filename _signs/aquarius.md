@@ -5,16 +5,14 @@ glyph: "♒"
 element: air
 order: 11
 mask: "the inventor"
-date: 2027-01-02
+date: 2027-01-03
 og_image: /assets/og-aquarius.png
 ---
 
-- **Started as:** Prototyping behind closed doors.
-- **On the road:** Your traditional co-ruler Saturn sits in your 3rd house of local environment, squaring the Capricorn stellium hidden in your 12th house. This makes today an inward-facing exercise in troubleshooting private blueprints. Meanwhile, Uranus (your modern ruler) in Gemini forms a harmonious sextile with Neptune in Aries, sparking quiet, visionary breakthroughs away from the crowd.
-- **Turning into:** A revolutionary concept ready to break cover when the time is right.
+- **Started as:** Testing the prototype.
+- **On the road:** With the Sun and Mercury in your house of endings, you are quietly taking apart what didn't work. The sextile between Uranus and Neptune encourages a visionary approach to what comes next, even if you aren't ready to show the world yet.
+- **Turning into:** A quiet, radical redesign.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Saturn in Aries (3rd house) squares Sun and Mercury in Capricorn (12th house). Uranus R (1°53′ Gemini) in the 5th house sextiles Neptune in Aries (3rd house) and squares Jupiter R in Leo (7th house).
-
+Sun/Mercury in 12th house; Uranus (R) in 5th. You are in the R&D phase; keep your experiments private until they are fully functional.
 </details>
-<p class="story-state"><strong>Story state:</strong> Prototyping behind closed doors → Refining the core prototype.</p>
+<p class="story-state"><strong>Story state:</strong> Testing the prototype → Quietly iterating.</p>

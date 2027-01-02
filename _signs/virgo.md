@@ -5,16 +5,14 @@ glyph: "♍"
 element: earth
 order: 6
 mask: "the archivist"
-date: 2027-01-02
+date: 2027-01-03
 og_image: /assets/og-virgo.png
 ---
 
 - **Started as:** Measuring the load-bearing capacity.
-- **On the road:** Mars sitting right at home in your 1st house receives a crisp, energizing trine from the Capricorn Sun-Mercury conjunction in your 5th house. Your creative assets, personal projects, and tactical execution are locked in harmony. You have the stamina and the analytical sharpness to archive old drafts and build robust new systems.
-- **Turning into:** A tangible inventory of what creative projects are actually worth finishing.
+- **On the road:** With Mars in your sign trining the Sun and Mercury, you have the analytical energy to categorize your creative assets with surgical precision. You are deciding what stays in the archives and what gets cleared out to make room for new work.
+- **Turning into:** A lighter, more purposeful collection of projects.
 <details class="profi"><summary>Profi (tap)</summary>
-
-Mars (9°36′ Virgo) in the 1st house trines the Sun-Mercury conjunction in Capricorn (5th house) and receives a supportive sextile from the Scorpio Moon (3rd house). Saturn in Aries rules the 8th house.
-
+Mars in 1st house trine Sun/Mercury in 5th. Your drive to organize is peaking; use this clarity to finalize the inventory of your passions.
 </details>
 <p class="story-state"><strong>Story state:</strong> Measuring the load-bearing capacity → Cataloging creative assets.</p>
